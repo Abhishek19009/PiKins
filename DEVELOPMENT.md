@@ -32,9 +32,9 @@ Configure a model provider via environment variable (e.g. `OPENROUTER_API_KEY`, 
 ## Source Layout
 
 Entrypoints:
-- `src/main/bootstrap.ts` — early startup window and `src/main/main.ts` loader
-- `src/renderer/renderer.ts` + `src/renderer/index.html` — main desktop UI
-- `src/preload/preload.cts` — sandboxed IPC bridge
+- `src/main/bootstrap.ts`: early startup window and `src/main/main.ts` loader
+- `src/renderer/renderer.ts` + `src/renderer/index.html`: main desktop UI
+- `src/preload/preload.cts`: sandboxed IPC bridge
 
 | Directory | Responsibility |
 | --- | --- |

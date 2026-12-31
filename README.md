@@ -26,8 +26,7 @@
 
 <br />
 
-<img src="assets/examples/team-light.png#gh-light-mode-only" alt="PiKins desktop workspace showing Chief delegating tasks to DocFoo, Ada, and Lin with pinned browser preview and team routines" width="920" />
-<img src="assets/examples/team-dark.png#gh-dark-mode-only" alt="PiKins desktop workspace showing Chief delegating tasks to DocFoo, Ada, and Lin with pinned browser preview and team routines" width="920" />
+<img src="assets/examples/team-dark.png" alt="PiKins desktop workspace showing Chief delegating tasks to DocFoo, Ada, and Lin with pinned browser preview and team routines" width="920" />
 
 </div>
 
@@ -39,7 +38,7 @@ Most desktop AI apps give you a pile of disposable chat tabs. Every new task sta
 
 **PiKins gives you a persistent, local-first team:**
 
-- **Named teammates with continuous memory.** Each bot keeps its own instructions, workspace folder, continuous compacted conversation, and learned memory—plus an idle sleep lifecycle so inactive sessions stay light.
+- **Named teammates with continuous memory.** Each bot keeps its own instructions, workspace folder, continuous compacted conversation, and learned memory, with an idle sleep lifecycle so inactive sessions stay light.
 - **Chief coordination without blocking.** Ask **Chief** to coordinate across specialists (research, design, implementation). Chief dispatches independent work, tracks every task and routine, and reports back as each teammate finishes.
 - **Grounded document answers via DocFoo.** Built-in integration with [DocFoo](https://github.com/Abhishek19009/docfoo-cli) brings whole-section retrieval, inline cropped figures, study notes, and interactive knowledge-graph replay right into your workspace.
 - **Isolated per-bot Chromium & explicit approvals.** Every teammate gets its own persistent browser preview with manual takeover and sign-in shielding. Clicks, typing, screenshots, file writes, deletes, and shell commands pass through clear, revocable approval gates.
@@ -82,7 +81,7 @@ Instead of paraphrased walls of text, PiKins teammates share grounded evidence, 
 
 1. **Assemble your team:** Create named teammates with custom roles, model/thinking settings, optional coding workspaces, and procedural pixel-animal avatars.
 2. **Coordinate through Chief:** Send a multi-part goal to Chief (from desktop or Telegram) or message any teammate directly with `@mentions` and `#skills`.
-3. **Ground & execute safely:** Teammates retrieve cited evidence through DocFoo, browse in isolated Chromium tabs, run scoped subagents (`explore` / `work`), or pair on live Marimo notebooks—all gated by explicit action approvals and inline Q&A cards.
+3. **Ground & execute safely:** Teammates retrieve cited evidence through DocFoo, browse in isolated Chromium tabs, run scoped subagents (`explore` / `work`), or pair on live Marimo notebooks, all gated by explicit action approvals and inline Q&A cards.
 4. **Stay continuous:** Background compaction archives older history cleanly while preserving crucial user preferences, routines run in the system tray, and everything persists locally in SQLite.
 
 ---
