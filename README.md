@@ -26,7 +26,8 @@
 
 <br />
 
-<img src="assets/hero.gif" alt="PiKins desktop demo showing Chief delegation, DocFoo grounded citations with figures, knowledge graph replay, live Marimo notebooks, and isolated per-bot browsing" width="920" />
+<img src="assets/examples/team-light.png#gh-light-mode-only" alt="PiKins desktop workspace showing Chief delegating tasks to DocFoo, Ada, and Lin with pinned browser preview and team routines" width="920" />
+<img src="assets/examples/team-dark.png#gh-dark-mode-only" alt="PiKins desktop workspace showing Chief delegating tasks to DocFoo, Ada, and Lin with pinned browser preview and team routines" width="920" />
 
 </div>
 
