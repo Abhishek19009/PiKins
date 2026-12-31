@@ -1,0 +1,26 @@
+import { mkdirSync, copyFileSync, cpSync, rmSync } from 'node:fs';
+mkdirSync('dist/renderer', {recursive: true});
+copyFileSync('src/renderer/index.html', 'dist/renderer/index.html');
+copyFileSync('src/renderer/app/startup-error.html', 'dist/renderer/startup-error.html');
+copyFileSync('src/renderer/app/startup.html', 'dist/renderer/startup.html');
+copyFileSync('src/renderer/app/startup.css', 'dist/renderer/startup.css');
+copyFileSync('src/renderer/app/launch.css', 'dist/renderer/launch.css');
+copyFileSync('src/renderer/styles/style.css', 'dist/renderer/style.css');
+copyFileSync('src/renderer/styles/ui.css', 'dist/renderer/ui.css');
+copyFileSync('src/renderer/browser/browser-workspace.css', 'dist/renderer/browser-workspace.css');
+copyFileSync('src/renderer/docfoo/docfoo.css', 'dist/renderer/docfoo.css');
+copyFileSync('src/renderer/integrations/marimo/marimo.css', 'dist/renderer/marimo.css');
+copyFileSync('src/renderer/styles/sketch.css', 'dist/renderer/sketch.css');
+cpSync('src/main/runtime/python', 'dist/main/python', { recursive: true });
+copyFileSync('src/main/app/updates/app-update-worker.ps1', 'dist/main/app-update-worker.ps1');
+copyFileSync('src/main/app/updates/app-update-launcher.ps1', 'dist/main/app-update-launcher.ps1');
+copyFileSync('src/main/workspace/project-task.ps1', 'dist/main/project-task.ps1');
+rmSync('dist/bundled-skills', { recursive: true, force: true });
+rmSync('dist/main/document-skills.js', { force: true });
+rmSync('dist/main/document-skills.js.map', { force: true });
+cpSync('src/bundled-skills', 'dist/bundled-skills', { recursive: true });
+cpSync('src/renderer/assets', 'dist/renderer/assets', { recursive: true });
+rmSync('dist/renderer/assets/fonts/excalifont', { recursive: true, force: true });
+rmSync('dist/renderer/assets/brand', { recursive: true, force: true });
+for (const extension of ['svg', 'png', 'ico'])
+  copyFileSync(`build/icon.${extension}`, `dist/renderer/assets/icon.${extension}`);

@@ -1,0 +1,15 @@
+{
+  "product": "PiKins",
+  "sourceRepository": "Abhishek19009/PiKins",
+  "publicRepository": "Abhishek19009/PiKins",
+  "branch": "main",
+  "versionFile": "package.json",
+  "versionFormat": "json",
+  "publicFiles": ["README.md", "LICENSE", "SECURITY.md", "SUPPORT.md"],
+  "artifacts": [
+    "PiKins-{version}-win-x64-setup.exe",
+    "PiKins-{version}-win-x64-portable.zip",
+    "SHA256SUMS.txt"
+  ],
+  "migrationPins": {}
+}

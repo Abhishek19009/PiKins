@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="operator-token" content="__OPERATOR_TOKEN__"><title>Cosmic PiKins · Model selector</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/ui.css"><script src="/ui.js" defer></script></head>
+<body><main>
+  <header><img src="/icon.svg" width="48" height="48" alt=""><div><h1>Cosmic PiKins</h1><p>Free-model Worker · local control panel</p></div></header>
+  <section class="current"><span class="label">Saved Worker configuration</span><strong id="current">Loading…</strong><a id="endpoint" target="_blank" rel="noopener noreferrer"></a></section>
+  <section>
+    <div class="heading"><h2>Choose a model</h2><button id="refresh" class="secondary">Refresh models</button></div>
+    <label id="model-label" for="model-input">Configured OpenAI-compatible models</label>
+    <div id="model-picker" class="model-picker">
+      <select id="models" hidden aria-hidden="true" tabindex="-1" disabled><option value="">Loading models…</option></select>
+      <div class="model-picker-control">
+        <input id="model-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="model-options" aria-labelledby="model-label" autocomplete="off" spellcheck="false" placeholder="Loading models…" disabled>
+        <button id="model-toggle" type="button" aria-label="Toggle model choices" tabindex="-1" disabled><span aria-hidden="true">▾</span></button>
+      </div>
+      <div id="model-options" class="model-options" role="listbox" aria-labelledby="model-label" hidden></div>
+      <span id="model-results" class="sr-only" role="status" aria-live="polite"></span>
+    </div>
+    <label class="check"><input id="price-sort" type="checkbox"> Sort by estimated price instead of provider</label>
+    <p id="details" class="details">Only providers with API credentials in this process's environment are listed.</p>
+    <p class="hint">Prices are per 1M tokens (input / output), from the available catalogue—not a billing guarantee. InferX and zero/missing-price entries are marked unknown, never assumed free. Price sorting weights input and output equally.</p>
+    <div id="warnings" role="status"></div>
+    <button id="update" disabled>Test &amp; update Worker</button>
+    <p class="hint">Runs a small real inference request (uses upstream quota), stages the model and key, then activates the tested configuration. Leave this panel's console open until it finishes. API keys never enter this page.</p>
+  </section>
+  <section id="progress" hidden aria-live="polite"><h2 id="status">Update progress</h2><ol id="steps"></ol><pre id="error" role="alert" hidden></pre></section>
+  <footer><span id="notice" role="status"></span><button id="close" class="secondary">Close panel</button></footer>
+</main></body></html>

@@ -1,0 +1,160 @@
+{
+  "repository": "https://github.com/lobehub/lobe-icons",
+  "commit": "79b551cf26aab9ea4ac701fb807160950a5b860f",
+  "files": {
+    "llamacpp.svg": {
+      "source": "media/llama1-icon-transparent.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/ggml-org/llama.cpp/9c2e0e491a822adae1f0b1c831adb4160057d24f/media/llama1-icon-transparent.svg",
+      "license": "MIT; see LLAMACPP-LICENSE.txt",
+      "modifications": "Removed editor metadata and unused styles; preserved paths and orange fill.",
+      "sha256": "ce693c79835f9d11e445448afb3705f85b977fd55ea02703c2ff6eb15ad1bb03"
+    },
+    "antgroup.svg": {
+      "source": "antgroup.svg",
+      "sha256": "0da4c28aae987c169ccd73d572659e3eca89df8e64efd0c3bcdde73f6c79fab9"
+    },
+    "anthropic.svg": {
+      "source": "anthropic.svg",
+      "sha256": "e833fdfa7e7187a86a05b870925067556a506dcd4239089aed73e1e58c9366a3"
+    },
+    "azureai.svg": {
+      "source": "azureai-color.svg",
+      "sha256": "89bef85d67f45984dba85f8d7e6a8ed91585f706c43f7236a89590d8f4940fde"
+    },
+    "baseten.svg": {
+      "source": "baseten.svg",
+      "sha256": "d560883f6df500c1290b2fb2018836d853c72697c1fc252793538fabf53ff28d"
+    },
+    "bedrock.svg": {
+      "source": "bedrock.svg",
+      "sha256": "b07f07bb6b77a1ee83916430250dc9adfc799ec43fbc5932947af099bcfcb9f9"
+    },
+    "cerebras.svg": {
+      "source": "cerebras.svg",
+      "sha256": "05af9593eca3fefdb30c5ad042040f008beea2b27e0a6b7315c319492f7a44ff"
+    },
+    "cloudflare.svg": {
+      "source": "cloudflare-color.svg",
+      "sha256": "cee35d3f0ecb7925ce0a89aeaff8b907cadae7c3fe44a23e4001cc8d5ee57502"
+    },
+    "deepseek.svg": {
+      "source": "deepseek-color.svg",
+      "sha256": "deba5f98a5c1796e20fcac3149bcd7eb8a32f0bdd04d048819400b1f28bd1439"
+    },
+    "fireworks.svg": {
+      "source": "fireworks.svg",
+      "sha256": "9991ab2a8331096d3f408e07a5f2e1cb54c369143dd9fc7a97f6458478b33fe3"
+    },
+    "gemini.svg": {
+      "source": "gemini-color.svg",
+      "sha256": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602"
+    },
+    "githubcopilot.svg": {
+      "source": "githubcopilot.svg",
+      "sha256": "bbc7fddc13448236e5edea8c399d2072dc40aa5da5bca07f7a2f412405c500a3"
+    },
+    "google.svg": {
+      "source": "google-color.svg",
+      "sha256": "4e6aa8892ef15a6b431f40f2c9045979bf7e2357524e7bbb89b353cf4f32a5ac"
+    },
+    "groq.svg": {
+      "source": "groq.svg",
+      "sha256": "078d5cf6e7a54905040c15ddacf5ea33c13042fe7739e820cedc2096e4406651"
+    },
+    "huggingface.svg": {
+      "source": "huggingface-color.svg",
+      "sha256": "5d39d66bb6c9b026d3cb5de7bd9978dad3906570df2aca8f00078a6f8a3d0f5e"
+    },
+    "inception.svg": {
+      "source": "inception.svg",
+      "sha256": "aa491f544e8b77f520e7d7d1dc2362a2212dc6cd1a9373b97bb447c3f848d213"
+    },
+    "inferx.svg": {
+      "source": "inferx-logo-symbol-media.svg",
+      "sourceUrl": "https://inferx.net/inferx-logo-symbol-media.svg",
+      "sourcePage": "https://inferx.net/media",
+      "license": "InferX brand asset; see NOTICE.md. Not covered by the LobeHub MIT license.",
+      "sha256": "288d1c37dbf096e2a3e3b207408a4aee2938b5e0cd9aa28e19c5c6994baa23a9"
+    },
+    "kimi.svg": {
+      "source": "kimi.svg",
+      "sha256": "ed08131b46acf70e6e2144eceb775e74098b58ea65fa21eaee04be7b05cfe63b"
+    },
+    "meta.svg": {
+      "source": "meta-color.svg",
+      "sha256": "adf9f2c1a646ccd3a37ca8c2e7e5985d64630cd633f4b95fba393d1d44e0578c"
+    },
+    "minimax.svg": {
+      "source": "minimax-color.svg",
+      "sha256": "7f7187fa6d9b341ac5f22f6c5a970523afb439dc45566d64eb4f4b9b604d6b01"
+    },
+    "mistral.svg": {
+      "source": "mistral-color.svg",
+      "sha256": "722f74b289d95486b43662fe24fa883b333701296f618406cd0ed502299170b6"
+    },
+    "moonshot.svg": {
+      "source": "moonshot.svg",
+      "sha256": "435f41b74e6a87639b6bf860e9628f20cbe7d6229bece412d548f4cea3081852"
+    },
+    "nvidia.svg": {
+      "source": "nvidia-color.svg",
+      "sha256": "8c941e4eb8b782eccaaea1240c059d20be33ab8eda28d7c9ed9b53ac802fe683"
+    },
+    "openai.svg": {
+      "source": "openai.svg",
+      "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186"
+    },
+    "opencode.svg": {
+      "source": "opencode.svg",
+      "sha256": "7cfa6e9d6726f7c9fa26c7d9aef0dfec52d20a137380454340f30f12ccbfd302"
+    },
+    "openrouter.svg": {
+      "source": "openrouter.svg",
+      "sha256": "ae671cc83de9bd45db97a47ed5e38a4e1bd9f93a12be495ba4b4f8b284026bca"
+    },
+    "qwen.svg": {
+      "source": "qwen-color.svg",
+      "sha256": "77f5768c66d08ce1d3d14e73373975c1bc0454be88c81523ddd0ffd7e2974029"
+    },
+    "radius.svg": {
+      "source": "assets/radius/favicon.svg",
+      "sourceUrl": "https://radius.earendil.com/assets/radius/favicon.svg?v=f9764e49-8bd6-4068-9146-fe097c3433e7",
+      "sourcePage": "https://radius.earendil.com",
+      "license": "Radius brand asset; see NOTICE.md. Not covered by the LobeHub MIT license.",
+      "modifications": "Replaced page/system-theme CSS with a fixed dark fill for app-controlled monochrome theme inversion; path unchanged.",
+      "sha256": "70348e8a33aca6fe4a8a50b2e24049e2b5b9c4af2a8f7eafe727673b68a74972"
+    },
+    "typesafe.svg": {
+      "source": "Inline mobile logo SVG #svg-684955628_986",
+      "sourceUrl": "https://typesafe.ai/",
+      "sourcePage": "https://typesafe.ai/",
+      "license": "TypeSafe AI brand asset; see NOTICE.md. Not covered by the LobeHub MIT license.",
+      "modifications": "Extracted the mobile logo, added the SVG namespace, removed page-only ID/overflow metadata, and resolved its CSS fill variable to dark ink for app-controlled monochrome theme inversion; path unchanged.",
+      "sha256": "ea691aeefcdddcf4cd46b3f7769e3c7e4ddc7f2c6c3a8aadc11ef69ec76fe49b"
+    },
+    "together.svg": {
+      "source": "together-color.svg",
+      "sha256": "27ccaf118a431c386b88418a34a4346afd9638dde10e3f2295db2eec1fa5898a"
+    },
+    "vercel.svg": {
+      "source": "vercel.svg",
+      "sha256": "4874d52d8b2ce7c309cbd10c424fee123b2c9483e76d76ad0dca41794483eb24"
+    },
+    "vertexai.svg": {
+      "source": "vertexai.svg",
+      "sha256": "3a78043e65f2dad8a6278f5eaf7b5d636810a7b901efe03430ef2f40f3b38b2e"
+    },
+    "xiaomi.svg": {
+      "source": "xiaomimimo.svg",
+      "sha256": "b04ad7dad52af2212c4567daf0ee6856f2c4625c92c680a27f9880295d558b71"
+    },
+    "xai.svg": {
+      "source": "xai.svg",
+      "sha256": "89eb7de9f0d02a41cfecd9109e253d7fd3529e27467dee4254faa67f3ac21451"
+    },
+    "zai.svg": {
+      "source": "zai.svg",
+      "sha256": "e748cb5108ce37b116d7a5ba97d37e0ae97eadf6849b0de11afb248e244a01e1"
+    }
+  }
+}

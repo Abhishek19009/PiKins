@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-animations="on"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://logos.composio.dev; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'"><title>PiKins</title><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./launch.css"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./ui.css"><link rel="stylesheet" href="./browser-workspace.css"><link rel="stylesheet" href="./docfoo.css"><link rel="stylesheet" href="./marimo.css"><link rel="stylesheet" href="./sketch.css"></head>
+<body>
+<div id="launch-intro" class="launch-intro" aria-label="Launching PiKins"></div>
+<div class="app">
+  <aside id="sidebar" class="sidebar">
+    <div class="windowbar"><div id="window-controls" class="window-controls"><button id="min" class="window-control" title="Minimize window" aria-label="Minimize window"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 11h10"/></svg></button><button id="max" class="window-control" title="Maximize window" aria-label="Maximize window" data-maximized="false"><svg class="maximize-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="3" width="10" height="10" rx=".7"/></svg><svg class="restore-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 5V2h9v9h-3"/><rect x="2" y="5" width="9" height="9" rx=".7"/></svg></button><button id="close" class="window-control window-close" title="Hide to system tray" aria-label="Hide to system tray"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8"/></svg></button></div><button id="create" class="icon add-bot" title="Create a bot (Ctrl+N)" aria-label="Create a bot" aria-keyshortcuts="Control+n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+    <div class="sidebar-tools"><label class="sidebar-search"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" placeholder="Search" autocomplete="off" aria-label="Search bots"></label><button id="create-bot-collection" class="icon" title="New bot collection (Ctrl+Shift+N)" aria-label="New bot collection" aria-keyshortcuts="Control+Shift+n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3ZM12 11v6m-3-3h6"/></svg></button></div>
+    <div id="bot-selection-actions" class="bot-selection-actions hidden" role="group" aria-label="Selected bots"><span id="bot-selection-count" role="status" aria-live="polite"></span><button id="move-selected-bots" type="button" class="secondary" aria-haspopup="menu">Move to</button><button id="clear-bot-selection" type="button" class="icon" title="Clear selection" aria-label="Clear bot selection">×</button></div>
+    <div id="bots" class="bot-list" aria-label="Bots; Ctrl+click to select, Shift+click for a range"></div>
+    <div class="sidebar-footer"><button id="plugins" class="sidebar-plugin"><span class="plugin-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="m17.5 2 1.4 3.6L22.5 7l-3.6 1.4-1.4 3.6-1.4-3.6L12.5 7l3.6-1.4Z"/></svg></span> Apps &amp; Skills <span id="plugin-count" class="plugin-count"></span></button><button id="settings" class="account"><span class="account-avatar"><img src="./assets/icon.svg" alt="" width="30" height="30"></span><span><strong class="pikins-wordmark">Pi<span class="pikins-k">K</span>ins</strong><small>Settings &amp; providers</small></span><span class="chevron">⌄</span></button></div>
+  </aside>
+  <main class="center">
+    <header class="chat-head">
+      <div id="chat-window-controls" class="chat-window-controls hidden"></div>
+      <button id="toggle-sidebar" class="head-icon sidebar-toggle" title="Hide teammate sidebar (C)" aria-label="Hide teammate sidebar" aria-keyshortcuts="c" aria-expanded="true" aria-controls="sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path class="sidebar-collapse-arrow" d="m16 9-3 3 3 3"/></svg></button>
+      <div class="identity"><span id="bot-icon" class="avatar"></span><span id="bot-title"></span><span id="chief-badge" class="pill hidden">Chief</span><span id="compaction-notice" class="compaction-notice hidden" role="status" aria-live="polite">Tidying things up..</span></div>
+      <div class="head-actions">
+        <label class="font-control" title="Chat and input text size (Ctrl + mouse wheel)"><span class="font-small" aria-hidden="true">A</span><input id="font-slider" type="range" min="14" max="40" step="1" value="16" aria-label="Chat and input font size" aria-valuetext="16 pixels"><span class="font-large" aria-hidden="true">A</span><output id="font-value" for="font-slider">16</output></label>
+        <button id="edit-bot" class="head-icon" title="Customize bot" aria-label="Customize bot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 1.6-3.2 1.8 1.8 0 0 1 1.4-2.9h1.6A3.4 3.4 0 0 0 21 11.5 9 9 0 0 0 12 3Z"/><circle cx="7.5" cy="10" r=".8"/><circle cx="11" cy="7" r=".8"/><circle cx="15.5" cy="8" r=".8"/><circle cx="7.5" cy="14.5" r=".8"/></svg></button>
+        <button id="clear-chat" class="head-icon head-session-action hidden" title="Clear DocFoo chat" aria-label="Clear DocFoo chat"><svg data-icon="fresh-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13v4a2 2 0 0 1-2 2H7l-4 3V5a2 2 0 0 1 2-2h6"/><path d="m18 2 1.3 3.7L23 7l-3.7 1.3L18 12l-1.3-3.7L13 7l3.7-1.3Z"/></svg><span>Clear</span></button>
+        <button id="docfoo-browse" class="head-icon hidden" title="Browse DocFoo collections" aria-label="Browse DocFoo collections"><svg data-icon="document-library" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="4" height="15" rx=".7"/><rect x="9" y="4" width="4" height="15" rx=".7"/><path d="m15 5 4-1 3 14-4 1ZM3 8h4m2 0h4M2 21h20"/></svg></button>
+        <button id="open-workspace" class="head-icon" title="Open bot workspace" aria-label="Open bot workspace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V7a2 2 0 0 0-2-2h-7L9 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14l4-10H8L4 21"/></svg></button>
+        <button id="more-options" class="head-icon" title="Model and thinking options" aria-label="Model and thinking options" aria-expanded="false" aria-controls="response-options"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h4m4 0h8M4 17h10m4 0h2"/><circle cx="10" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></svg></button>
+        <button id="toggle-panel" class="head-icon" title="View your bot's space (S)" aria-label="View your bot's space" aria-keyshortcuts="s" aria-controls="sidepanel" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg></button>
+      </div>
+      <div id="response-options" class="response-options hidden" role="group" aria-label="Model and thinking options">
+        <div class="model-field"><span id="model-field-label">Model</span><details id="model-picker" class="model-picker"><summary class="input model-trigger" aria-labelledby="model-field-label model-value"><span id="model-value">Bot default</span></summary><div id="model-choices" class="model-choices" role="group" aria-label="Available models"></div></details><select id="model" class="hidden" aria-hidden="true" tabindex="-1"><option value="">Bot default</option></select></div>
+        <label><span>Thinking</span><select id="thinking" title="Thinking level"></select></label>
+        <section id="session-stats" class="session-stats" aria-labelledby="session-stats-title"><h3 id="session-stats-title">Chat stats</h3><dl><div><dt>Context</dt><dd id="context-tokens">0 tokens</dd></div><div><dt>Price</dt><dd id="session-cost" title="Cumulative price for this chat, including all compactions.">$0.000</dd></div></dl></section>
+      </div>
+    </header>
+    <div class="workspace-strip"><span>Workspace:</span><span id="workspace-label">none</span><span id="workspace-notice" class="workspace-notice hidden" role="status"></span></div>
+    <section id="marimo-running" class="marimo-running hidden" aria-label="Running notebook"></section>
+    <div id="transcript" class="transcript" role="log" aria-live="polite" aria-label="Conversation"></div>
+    <button id="chat-latest" class="history-latest hidden" type="button">↓ Latest messages</button>
+    <div class="human-interactions">
+      <div id="team-subagent-setups" class="team-question-stack hidden" role="region" aria-label="Team subagent configuration"></div>
+      <div id="team-questions" class="team-question-stack hidden" role="region" aria-label="Team questions" aria-live="polite"></div>
+      <div id="approvals" class="approval-stack" role="region" aria-label="Pending permissions" aria-live="polite"></div>
+    </div>
+    <div class="compose-wrap"><div id="attachment-chip" class="attachment-chip"></div><div id="speech-status" class="speech-status hidden" role="status" aria-live="polite"></div>
+      <div class="composer">
+        <button id="attach" class="compose-icon" title="Attach documents, text or images" aria-label="Attach documents, text or images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <textarea id="message" rows="1" placeholder="Message your bot" aria-label="Message"></textarea>
+        <button id="speech-mic" class="compose-icon" title="Speech to text" aria-label="Speech to text" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button>
+        <button id="send" class="send" title="Send message" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+        <button id="stop" class="stop hidden" title="Stop bot" aria-label="Stop bot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+      </div>
+    </div>
+  </main>
+  <aside id="sidepanel" class="detail hidden"><header class="detail-header"><span id="detail-name">Your bot's space</span><button id="hide-panel" class="icon" aria-label="Close side panel">×</button></header>
+    <div id="browser-tabs" class="browser-tabs hidden" role="tablist" aria-label="Browser tabs"></div>
+    <div id="docfoo-space" class="hidden"></div>
+    <div id="side-overview" class="detail-overview">
+      <section id="side-screen" class="side-screen"><div id="side-screen-frame" class="side-screen-frame" role="button" tabindex="0" aria-label="Expand your bot's browser"><div class="screen-chrome" aria-hidden="true"><span class="screen-dots">● ● ●</span><span id="screen-chrome-url">Browser</span></div><div id="side-screen-art" class="side-screen-art"></div><div id="screen-surface"></div><div class="screen-dock" aria-hidden="true"><svg width="62" height="14" viewBox="0 0 62 14" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="7" cy="7" r="4"/><path d="M27 3h8v8h-8ZM31 3v8m-4-4h8"/><rect x="47" y="3" width="10" height="8" rx="1"/></svg></div></div><div class="screen-meta"><span class="screen-status-dot"></span><span id="screen-label">Browser is ready</span><button id="close-browser" class="screen-close" title="Close browser" aria-label="Close browser" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18m-9 4 5 5m0-5-5 5"/></svg></button><button id="screen-expand" class="screen-expand" title="Expand browser" aria-label="Expand browser">↗</button></div></section>
+      <div class="side-scroll"><section class="side-routines"><div class="pane-heading"><h2 id="routines-title">Routines</h2><button id="add-routine" class="icon circled" title="Create routine" aria-label="Create routine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div><div id="routines-list"></div><p class="hint">Runs while PiKins is open. Missed runs happen once next launch.</p></section>
+      <section class="side-activity"><button id="activity-toggle" class="activity-toggle" aria-expanded="false">Team activity <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg></button><div id="activity-body" class="hidden"><div id="handoff-list"></div><p id="activity-hint" class="hint">Each teammate keeps its own tools and permissions. Stop a delegated task explicitly; completed actions are not undone.</p></div></section></div>
+    </div>
+    <div id="browser-pane" class="browser-pane hidden">
+      <div class="browser-toolbar"><button id="browser-back" title="Back">←</button><button id="browser-forward" title="Forward">→</button><button id="browser-reload" title="Reload">↻</button><input id="address" aria-label="Browser address" placeholder="Website URL or local file path"><button id="browser-go" title="Go">↵</button><button id="annotation-toggle" class="annotation-toggle hidden" aria-pressed="false">Comment</button></div>
+      <div class="browser-status"><span id="browser-title">Bot's browser</span><div><button id="browser-shield" title="Keep this page private from the bot">◈</button><button id="browser-pause" title="Pause bot browser access">Ⅱ</button></div></div>
+      <div class="browser-workspace"><div id="browser-surface" role="tabpanel" aria-label="Active browser page"></div>
+        <aside id="annotation-panel" class="annotation-panel hidden" aria-label="Send comments to bot">
+          <header><strong>Send comments to bot</strong><button id="annotation-close" class="icon" aria-label="Close comments">×</button></header>
+          <p id="annotation-hint" class="hint" role="status"></p>
+          <p class="annotation-instructions">Click the parts of the page you want to change. Click again to deselect. Close this sidebar to return to browsing.</p>
+          <section id="annotation-progress" class="annotation-progress hidden" aria-label="Bot progress">
+            <strong id="annotation-progress-title"></strong>
+            <p id="annotation-progress-status" role="status" aria-live="polite"></p>
+            <p id="annotation-progress-error" class="hidden"></p>
+            <div id="annotation-response" class="annotation-response hidden" aria-label="Bot update"></div>
+            <div id="annotation-approvals"></div>
+            <div id="annotation-questions"></div>
+          </section>
+          <div id="annotation-selection" class="annotation-selection"></div>
+          <textarea id="annotation-comment" rows="3" maxlength="2000" placeholder="What should change?" aria-label="Comment on selected areas"></textarea>
+          <div class="annotation-editor-actions"><button id="annotation-save" class="secondary" disabled>Add comment</button><button id="annotation-cancel" class="secondary hidden">Cancel edit</button></div>
+          <div id="annotation-comments" class="annotation-comments"></div>
+          <button id="annotation-send" class="primary" disabled>Send comments</button>
+        </aside>
+      </div>
+      <p class="hint">Take over to sign in. Private pages are invisible to bots.</p>
+    </div>
+  </aside>
+</div>
+<div id="browser-dim" class="browser-dim hidden"></div><div id="birth-overlay" class="birth-overlay hidden" role="dialog" aria-label="New bot created"></div><div id="toast" class="toast hidden" role="status"></div><div id="modal" class="modal-backdrop hidden"></div>
+<script src="./renderer.js"></script></body></html>

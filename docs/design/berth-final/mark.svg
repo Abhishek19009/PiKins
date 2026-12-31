@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" role="img" aria-label="Berth — persistent teammates">
+  <title>Berth / Final mark</title>
+  <desc>The original three distinct faceless resident forms, including a subtly taller central lead, above a solid rectangular foundation with straight edges. Independent of the app name.</desc>
+  <g transform="translate(0 8)">
+    <path d="M52 84L64 72H80L92 84V144H80V124H64V144H52Z"/>
+    <path d="M108 64L120 52H148V144H136V120H120V144H108Z"/>
+    <path d="M164 72H192L204 84V144H188V124H176V144H164Z"/>
+    <rect x="44" y="156" width="168" height="32"/>
+  </g>
+</svg>

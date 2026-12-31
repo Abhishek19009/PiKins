@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 3,
+  "sourceManifest": "../../captures-review/manifest.json",
+  "models": {
+    "teammatesAndDocfoo": "openai-codex/gpt-6-luna",
+    "marimoBuildAndLivePairing": "openai-codex/gpt-6.1-sol",
+    "technicalHeroAndDocfoo": "openai-codex/gpt-6.1-sol",
+    "technicalHeroThinking": "low",
+    "clarificationRetake": "openai-codex/gpt-6.1-sol",
+    "clarificationThinking": "low",
+    "delegationDemo": "openai-codex/gpt-6-luna"
+  },
+  "previewMethod": "Lossless WebP at original dimensions; no recoloring or retouching.",
+  "scenes": [
+    {
+      "name": "team",
+      "sourceScene": "01-chief-team-result"
+    },
+    {
+      "name": "documents",
+      "sourceScene": "03-attachments-skill-and-document-outputs"
+    },
+    {
+      "name": "apps",
+      "sourceScene": "17-connected-apps-catalogue"
+    },
+    {
+      "name": "app-access",
+      "sourceScene": "19-app-access-per-teammate"
+    },
+    {
+      "name": "app-result",
+      "sourceScene": "22-real-app-reading-list"
+    },
+    {
+      "name": "browser-before",
+      "sourceScene": "05-browser-comments-before"
+    },
+    {
+      "name": "browser-after",
+      "sourceScene": "06-browser-comments-after"
+    },
+    {
+      "name": "notebook",
+      "sourceScene": "10-marimo-interactive-simulation"
+    },
+    {
+      "name": "notebook-damped",
+      "sourceScene": "10b-marimo-higher-damping"
+    },
+    {
+      "name": "pairing",
+      "sourceScene": "25-marimo-live-pairing-result"
+    },
+    {
+      "name": "library",
+      "sourceScene": "08-docfoo-four-paper-library"
+    },
+    {
+      "name": "sources",
+      "sourceScene": "07-docfoo-cross-document"
+    },
+    {
+      "name": "study",
+      "sourceScene": "09-study-comments-cross-document-answer"
+    },
+    {
+      "name": "note",
+      "sourceScene": "11-personal-note-with-image"
+    },
+    {
+      "name": "evidence",
+      "sourceScene": "12-teammate-reuses-docfoo-evidence"
+    },
+    {
+      "name": "retrieval",
+      "sourceScene": "23-recorded-graph-retrieval"
+    },
+    {
+      "name": "boundary",
+      "sourceScene": "24-docfoo-evidence-boundary"
+    },
+    {
+      "name": "routines",
+      "sourceScene": "13-team-routines"
+    },
+    {
+      "name": "teammate",
+      "sourceScene": "14-teammate-role-memory-and-workspace"
+    },
+    {
+      "name": "skills",
+      "sourceScene": "18-shared-skills-library"
+    },
+    {
+      "name": "questions",
+      "sourceScene": "20-clarifying-questions"
+    },
+    {
+      "name": "models",
+      "sourceScene": "21-model-and-thinking-choice"
+    },
+    {
+      "name": "handoff",
+      "sourceScene": "02-team-delegation-and-approval"
+    },
+    {
+      "name": "document-approval",
+      "sourceScene": "04-document-execution-approval"
+    },
+    {
+      "name": "notebook-approval",
+      "sourceScene": "15-marimo-notebook-write-approval"
+    },
+    {
+      "name": "persistent-browser",
+      "sourceScene": "26-persistent-browser-google-maps"
+    }
+  ],
+  "captures": [
+    {
+      "scene": "team",
+      "sourceScene": "01-chief-team-result",
+      "file": "team-light.png",
+      "sourceFile": "../../captures-review/01-chief-team-result-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T13:14:31.939Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "a86bab055c5873c76fe7ebee20558b178a1b5aa377416719e7353d40442cdd3f",
+      "preview": "team-light.webp",
+      "previewSha256": "683d08f82d9bb788fe2c370aae111657039c5941b7c182d3d5dc731cd82efec7"
+    },
+    {
+      "scene": "team",
+      "sourceScene": "01-chief-team-result",
+      "file": "team-dark.png",
+      "sourceFile": "../../captures-review/01-chief-team-result-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T13:14:35.525Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "b02ef449707716c27ef4d6037ffb68975c9c4c3a7ee508bfdac331d9eacb9732",
+      "preview": "team-dark.webp",
+      "previewSha256": "e60965d3d7e4760e2e03a38c7a96224f282e3fbc3fe96c8bac59a8349908fbad"
+    },
+    {
+      "scene": "documents",
+      "sourceScene": "03-attachments-skill-and-document-outputs",
+      "file": "documents-light.png",
+      "sourceFile": "../../captures-review/03-attachments-skill-and-document-outputs-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T05:55:33.764Z",
+      "width": 2160,
+      "height": 1200,
+      "sha256": "ce9929cfee912a7d13627d5150f55d589cce7c680ad028598e8a54c7e6f9e1e6",
+      "preview": "documents-light.webp",
+      "previewSha256": "6edeca3c44241f4a21b41956fbbf3517176cc2cf52d8f95e42376d653e6728bc"
+    },
+    {
+      "scene": "documents",
+      "sourceScene": "03-attachments-skill-and-document-outputs",
+      "file": "documents-dark.png",
+      "sourceFile": "../../captures-review/03-attachments-skill-and-document-outputs-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T05:55:36.149Z",
+      "width": 2160,
+      "height": 1200,
+      "sha256": "e02f03d787725fb5ad03d20beceb2a43ca93291e5b6e8d88ee37892f057e185c",
+      "preview": "documents-dark.webp",
+      "previewSha256": "6a2def63e263f4e0f74fb351b96994592187166d5a795aa1951343abdaf7fd6d"
+    },
+    {
+      "scene": "apps",
+      "sourceScene": "17-connected-apps-catalogue",
+      "file": "apps-light.png",
+      "sourceFile": "../../captures-review/17-connected-apps-catalogue-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:18:51.522Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "7452cb7fdf7c6596b347840ea5af9792a5298f283c7b4de78c28f0dd20cf9a44",
+      "preview": "apps-light.webp",
+      "previewSha256": "5327704e50624930541d75e75a97fe2c78d3054df0665a4e60d0a491a999b97d"
+    },
+    {
+      "scene": "apps",
+      "sourceScene": "17-connected-apps-catalogue",
+      "file": "apps-dark.png",
+      "sourceFile": "../../captures-review/17-connected-apps-catalogue-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:18:53.070Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "0055725d6cc4ef0509c49a396351570a26ff3cb1d9265f3f45c9c230f1d17310",
+      "preview": "apps-dark.webp",
+      "previewSha256": "6a0b37ef0c51d7a44762afe026477cf9a12ff5b1b7d488e873e42ad303d093a4"
+    },
+    {
+      "scene": "app-access",
+      "sourceScene": "19-app-access-per-teammate",
+      "file": "app-access-light.png",
+      "sourceFile": "../../captures-review/19-app-access-per-teammate-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:19:40.648Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "f7244aeec28dbbbd86b097b8c6ae26618b68312320bbb7015fc8a2af45f0f748",
+      "preview": "app-access-light.webp",
+      "previewSha256": "a933b3f51cc895cdde5c1bbc65bb247ffc1c42ecd300fbeff71cc49227b2b30c"
+    },
+    {
+      "scene": "app-access",
+      "sourceScene": "19-app-access-per-teammate",
+      "file": "app-access-dark.png",
+      "sourceFile": "../../captures-review/19-app-access-per-teammate-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:19:42.128Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "e1dae7c05c47ff0dc905877b4a04eec38a1357962bfee803e180b56c1a61ae75",
+      "preview": "app-access-dark.webp",
+      "previewSha256": "64dbbc457cd54dc40be36a8c9a587e71ac321c386a8c32fd7dc497c9c2939e46"
+    },
+    {
+      "scene": "app-result",
+      "sourceScene": "22-real-app-reading-list",
+      "file": "app-result-light.png",
+      "sourceFile": "../../captures-review/22-real-app-reading-list-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:18:43.149Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "820729099a72d58a306da5369fb34263d9f2a0acdde5661e7aa9146cdf2eaf6f",
+      "preview": "app-result-light.webp",
+      "previewSha256": "cf8b7513b6a1af3cc6d58af1e6a007b3ed95869088f0ee321eb3cf832791a595"
+    },
+    {
+      "scene": "app-result",
+      "sourceScene": "22-real-app-reading-list",
+      "file": "app-result-dark.png",
+      "sourceFile": "../../captures-review/22-real-app-reading-list-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:18:44.625Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "710a7f24625c7f7b6c6c1a82e258eb34755ed2e1a12828c86cd542e6f1057c20",
+      "preview": "app-result-dark.webp",
+      "previewSha256": "eb0bf5467e206fa2558e611ec0ed9e858546d0e584c49e77930265dc2c4430e9"
+    },
+    {
+      "scene": "browser-before",
+      "sourceScene": "05-browser-comments-before",
+      "file": "browser-before-light.png",
+      "sourceFile": "../../captures-review/05-browser-comments-before-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:23:56.478Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "f7d4fb1e74941065c586fe82b3bef31768d57b378a4cd11f1afa34235af6d19c",
+      "preview": "browser-before-light.webp",
+      "previewSha256": "2a00328d2a9986ff472daed09d852616695f617737e27f9bcf26fb21e5fdb1a6"
+    },
+    {
+      "scene": "browser-before",
+      "sourceScene": "05-browser-comments-before",
+      "file": "browser-before-dark.png",
+      "sourceFile": "../../captures-review/05-browser-comments-before-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:23:57.947Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "b73d5aa3a031d47e1a0712e2691fecd6010db6fe6df2af663f52dcf2f0d3beba",
+      "preview": "browser-before-dark.webp",
+      "previewSha256": "59794f23ce379fcfa36a86da83670a0b0762c38e12a135b1176d061a726c3136"
+    },
+    {
+      "scene": "browser-after",
+      "sourceScene": "06-browser-comments-after",
+      "file": "browser-after-light.png",
+      "sourceFile": "../../captures-review/06-browser-comments-after-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T02:32:53.171Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "b37be93fea75aa2b080f90f9e10e9d39a71254e915046d7eedb80c0f4d318072",
+      "preview": "browser-after-light.webp",
+      "previewSha256": "f321b62f5680b849adaeed9a8d598d7c3a57f0041e9facfab95faf78259c224c"
+    },
+    {
+      "scene": "browser-after",
+      "sourceScene": "06-browser-comments-after",
+      "file": "browser-after-dark.png",
+      "sourceFile": "../../captures-review/06-browser-comments-after-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T02:32:53.409Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "a4d0476ee0b1632d097d8321ddbfc2a11535a3fca412a97684bc1aeee9fb03ca",
+      "preview": "browser-after-dark.webp",
+      "previewSha256": "b07add2134c6274502ec5eac03b9b048b6e8a6a1fce95af67719408b7edcbce8"
+    },
+    {
+      "scene": "notebook",
+      "sourceScene": "10-marimo-interactive-simulation",
+      "file": "notebook-light.png",
+      "sourceFile": "../../captures-review/10-marimo-interactive-simulation-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:39:29.660Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "489a6238b7504e46843d1e0f86579433cdca777c38dfaa8ffdef0b775653311f",
+      "preview": "notebook-light.webp",
+      "previewSha256": "848a2ab400d89922e11d2282cc00445506a11d848435f592f5ab4614c07fa29a"
+    },
+    {
+      "scene": "notebook",
+      "sourceScene": "10-marimo-interactive-simulation",
+      "file": "notebook-dark.png",
+      "sourceFile": "../../captures-review/10-marimo-interactive-simulation-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:39:31.892Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "f9ec9ef97a6afd96e849f3fff3ae522ba6a74c185eae014713702f1436af7436",
+      "preview": "notebook-dark.webp",
+      "previewSha256": "b6c342b9e0db5eeef5037d10fce5166e72a9dcac8359e4444c01a021179bee8b"
+    },
+    {
+      "scene": "notebook-damped",
+      "sourceScene": "10b-marimo-higher-damping",
+      "file": "notebook-damped-light.png",
+      "sourceFile": "../../captures-review/10b-marimo-higher-damping-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:39:37.406Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "69a5c8cccb494699e39611c575a5d45b7b150ef0e76f0a0f6a1108bff8d20292",
+      "preview": "notebook-damped-light.webp",
+      "previewSha256": "496c6da3515c8fca28c6d3d766e7e1c2d7156bddc6756b8739a20f4d5c194b67"
+    },
+    {
+      "scene": "notebook-damped",
+      "sourceScene": "10b-marimo-higher-damping",
+      "file": "notebook-damped-dark.png",
+      "sourceFile": "../../captures-review/10b-marimo-higher-damping-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:39:39.673Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "920a421b8284bb67ad0bbf98b30e575e1969cfcac59d4e57e1a0c34d504becc1",
+      "preview": "notebook-damped-dark.webp",
+      "previewSha256": "a0b463fb3989592b5f8f215dbf25a0dd01fbf33d617f52e2b6ee681f4d4d6ee0"
+    },
+    {
+      "scene": "pairing",
+      "sourceScene": "25-marimo-live-pairing-result",
+      "file": "pairing-light.png",
+      "sourceFile": "../../captures-review/25-marimo-live-pairing-result-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T05:27:58.466Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "bcb1c8adac5f5055bf00464aea1b4f0b264af621d757e64c73bd01e200744fb4",
+      "preview": "pairing-light.webp",
+      "previewSha256": "f442a34240cd07aafbdb09e7be57ed649f2dcdcbf2b4adf2d37c6289044054ac"
+    },
+    {
+      "scene": "pairing",
+      "sourceScene": "25-marimo-live-pairing-result",
+      "file": "pairing-dark.png",
+      "sourceFile": "../../captures-review/25-marimo-live-pairing-result-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T05:28:00.766Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "9b79f09c090d67203be21e15419712ff7c84548979e6a4deff5a7b3ae5ce3ed1",
+      "preview": "pairing-dark.webp",
+      "previewSha256": "bd24638723ec3c59e6ddbed488268853b4564ace985e0d40dee49cf7f419be9d"
+    },
+    {
+      "scene": "library",
+      "sourceScene": "08-docfoo-four-paper-library",
+      "file": "library-light.png",
+      "sourceFile": "../../captures-review/08-docfoo-four-paper-library-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:21:05.658Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "875c22358f7b436bd1b59dc9e0432f11af397c5409e7b268e04e634f3a71a193",
+      "preview": "library-light.webp",
+      "previewSha256": "996ae4f8e7270487a28a834dcf1f5d4bd40bd1d1827ca02a5d0dc50c3e3b2489"
+    },
+    {
+      "scene": "library",
+      "sourceScene": "08-docfoo-four-paper-library",
+      "file": "library-dark.png",
+      "sourceFile": "../../captures-review/08-docfoo-four-paper-library-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:21:07.131Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "5aa104ca6293d67b71a9e70d077f87d51a65e8e9dc2311eea08cdc6d67c3b319",
+      "preview": "library-dark.webp",
+      "previewSha256": "3bb05c1dc018d2a85d03343ad916c8d92a8115f0673643dd31e16288fa10ef0d"
+    },
+    {
+      "scene": "sources",
+      "sourceScene": "07-docfoo-cross-document",
+      "file": "sources-light.png",
+      "sourceFile": "../../captures-review/07-docfoo-cross-document-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:20:55.528Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "1fb10aa49b9d5b3f3603f95d2b2889495bfd5a89b8ce11d572a8689a03b1a03b",
+      "preview": "sources-light.webp",
+      "previewSha256": "fe6175289adc09f95fa1bc1551e0ac5274153b10edc28a187ae15209af53ee8c"
+    },
+    {
+      "scene": "sources",
+      "sourceScene": "07-docfoo-cross-document",
+      "file": "sources-dark.png",
+      "sourceFile": "../../captures-review/07-docfoo-cross-document-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:20:57.003Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "0042d0cc56a72335d23ac938cb9ff77175919f52e3fbef1a5c0b6d3a19b9ac47",
+      "preview": "sources-dark.webp",
+      "previewSha256": "8b26f768d1002b81ee92d139e15e86e3ee58ed32ecf9789b9af54e67dcceb8f7"
+    },
+    {
+      "scene": "study",
+      "sourceScene": "09-study-comments-cross-document-answer",
+      "file": "study-light.png",
+      "sourceFile": "../../captures-review/09-study-comments-cross-document-answer-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:37:51.744Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "15a1e684bc934a890bfd2bca457316854eac02d3325cc89c88c5e5072d35dfac",
+      "preview": "study-light.webp",
+      "previewSha256": "cbdf3d007d9ea0ccbb0e9ef3a8dbde3900009aeac9f640f2dcb8228decd5fa0f"
+    },
+    {
+      "scene": "study",
+      "sourceScene": "09-study-comments-cross-document-answer",
+      "file": "study-dark.png",
+      "sourceFile": "../../captures-review/09-study-comments-cross-document-answer-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:37:54.169Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "11386e8db32b194c405875884287463eadfc92eca4ebfd27676c6d86668c1950",
+      "preview": "study-dark.webp",
+      "previewSha256": "2e5a156a0cf36b6bf98891d3bfca7d8cda1de7a89a80f6954d60a9bc536340c5"
+    },
+    {
+      "scene": "note",
+      "sourceScene": "11-personal-note-with-image",
+      "file": "note-light.png",
+      "sourceFile": "../../captures-review/11-personal-note-with-image-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:37:56.618Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "e649935b9673730da4b82059d96228c0039ef337b48d4fea3c7d97c03c1a3c48",
+      "preview": "note-light.webp",
+      "previewSha256": "d93a6576ba1f29391dd609f3169b32bc98d4f68c774ac22e6ba39d4871ee538e"
+    },
+    {
+      "scene": "note",
+      "sourceScene": "11-personal-note-with-image",
+      "file": "note-dark.png",
+      "sourceFile": "../../captures-review/11-personal-note-with-image-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:37:59.008Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "4c6c7b756a7f04e6dc72d363188aeaeed8c1fc8f9610a696c3134c5a84d11af9",
+      "preview": "note-dark.webp",
+      "previewSha256": "69b1bd7266c02ce14f8d1586b379ac2fd17ee43712c091f292bda1e842ef98c4"
+    },
+    {
+      "scene": "evidence",
+      "sourceScene": "12-teammate-reuses-docfoo-evidence",
+      "file": "evidence-light.png",
+      "sourceFile": "../../captures-review/12-teammate-reuses-docfoo-evidence-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T05:28:03.964Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "74b2dcb13260e93e09ba9180a7706a97771087c709317ee568ad44469d0e0d61",
+      "preview": "evidence-light.webp",
+      "previewSha256": "d56fffc5353c1aed1508d302561d552be9e17936066066240592fed6626bb018"
+    },
+    {
+      "scene": "evidence",
+      "sourceScene": "12-teammate-reuses-docfoo-evidence",
+      "file": "evidence-dark.png",
+      "sourceFile": "../../captures-review/12-teammate-reuses-docfoo-evidence-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T05:28:06.483Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "64694b0f5c918fd5317ac0a967b4fe477274f579160fc90a2ddf4643b40d585a",
+      "preview": "evidence-dark.webp",
+      "previewSha256": "fe4d4217cd3d3bc247eb2faee0f267db42efb38f39156db464d6afbc0bf86839"
+    },
+    {
+      "scene": "retrieval",
+      "sourceScene": "23-recorded-graph-retrieval",
+      "file": "retrieval-light.png",
+      "sourceFile": "../../captures-review/23-recorded-graph-retrieval-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:55:53.616Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "a93074c11d7362cdb0e40ed85f2fa2ee4e5ce581885b94d871d1f6c8f0ab51b3",
+      "preview": "retrieval-light.webp",
+      "previewSha256": "d75ce3a9d0cb44defe2c14a820ec6abb6f1895cff88384d3535679028f2e7bee"
+    },
+    {
+      "scene": "retrieval",
+      "sourceScene": "23-recorded-graph-retrieval",
+      "file": "retrieval-dark.png",
+      "sourceFile": "../../captures-review/23-recorded-graph-retrieval-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:55:55.601Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "264225af610a2d4ebc21fb249de6dd06b3a323f5aaefdedc039ebea52865a46b",
+      "preview": "retrieval-dark.webp",
+      "previewSha256": "0f8bba987901c705e77f83755c4fd241fe33fdcb9d4666b2a9b2c09c93b7389c"
+    },
+    {
+      "scene": "boundary",
+      "sourceScene": "24-docfoo-evidence-boundary",
+      "file": "boundary-light.png",
+      "sourceFile": "../../captures-review/24-docfoo-evidence-boundary-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:21:02.180Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "b88a0bd832246f2277139707d8a6355af53925b2dfa27320bb7385030ffbb33b",
+      "preview": "boundary-light.webp",
+      "previewSha256": "a380f0b17416e18e48cd0a597b81ebdd03d26fdeace75681d1aeadba2a4978b2"
+    },
+    {
+      "scene": "boundary",
+      "sourceScene": "24-docfoo-evidence-boundary",
+      "file": "boundary-dark.png",
+      "sourceFile": "../../captures-review/24-docfoo-evidence-boundary-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:21:03.686Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "eb4fa9d536e3f0b1d566564bf2bcf76826ddb89a25120e9f20c98b5df655fd85",
+      "preview": "boundary-dark.webp",
+      "previewSha256": "9710cf691501c22baef607d3144ba162d52a6e9697e40c00afe2d7016a8ea654"
+    },
+    {
+      "scene": "routines",
+      "sourceScene": "13-team-routines",
+      "file": "routines-light.png",
+      "sourceFile": "../../captures-review/13-team-routines-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T13:55:40.706Z",
+      "width": 1920,
+      "height": 1275,
+      "sha256": "94c3437a9904ad41c86634999b6f21c4b469dacb3fb27f3d44054222e19f0983",
+      "preview": "routines-light.webp",
+      "previewSha256": "31808755e364601340e8b7905778cd709bf94b22422ec887b3c420783031d1b1"
+    },
+    {
+      "scene": "routines",
+      "sourceScene": "13-team-routines",
+      "file": "routines-dark.png",
+      "sourceFile": "../../captures-review/13-team-routines-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T13:55:42.739Z",
+      "width": 1920,
+      "height": 1275,
+      "sha256": "f415122294882eec3a45a7534010930f23aa2423bca9b500b3dc94cf10fc6baa",
+      "preview": "routines-dark.webp",
+      "previewSha256": "8393dad656a2a28c797f0502838c28408a32fc9805d045ec6e230283e2371ee7"
+    },
+    {
+      "scene": "teammate",
+      "sourceScene": "14-teammate-role-memory-and-workspace",
+      "file": "teammate-light.png",
+      "sourceFile": "../../captures-review/14-teammate-role-memory-and-workspace-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:18:36.050Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "df3608ef8a4309d0417bb65c73488d17f8a459805f3b27d0009e50818343a268",
+      "preview": "teammate-light.webp",
+      "previewSha256": "6e6c4a6115da2ecc995f4c4ea3d0c8392d8376e8c94180f92515722b14dd0cf0"
+    },
+    {
+      "scene": "teammate",
+      "sourceScene": "14-teammate-role-memory-and-workspace",
+      "file": "teammate-dark.png",
+      "sourceFile": "../../captures-review/14-teammate-role-memory-and-workspace-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:18:37.523Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "ee4b429d32035b219de941f1469daae86508965a5fbfe7a442331e16d9784c9f",
+      "preview": "teammate-dark.webp",
+      "previewSha256": "bd48b089a87ee3976dc4946fb203c0634dc9b8a66db57fd24d7f1b1df217bfa0"
+    },
+    {
+      "scene": "skills",
+      "sourceScene": "18-shared-skills-library",
+      "file": "skills-light.png",
+      "sourceFile": "../../captures-review/18-shared-skills-library-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:18:54.774Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "0a1d419b3e0f1a75e62f3710da7b4ce4fef612ec6de6ecd2c62727301403b99d",
+      "preview": "skills-light.webp",
+      "previewSha256": "0230dc86f6d1567cab88ae4d01cdfb5fe093602dff16314a93742f69334106b1"
+    },
+    {
+      "scene": "skills",
+      "sourceScene": "18-shared-skills-library",
+      "file": "skills-dark.png",
+      "sourceFile": "../../captures-review/18-shared-skills-library-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:18:56.243Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "b3a4778ddc7d9d5b784613589d9b7e7b8491daffa6f5a3f44b31eb79f16f5c09",
+      "preview": "skills-dark.webp",
+      "previewSha256": "d17aa3d5daa331802d06f6257a55e57dc82b9b5b0a42c34b5d99de8eefaaf5c6"
+    },
+    {
+      "scene": "questions",
+      "sourceScene": "20-clarifying-questions",
+      "file": "questions-light.png",
+      "sourceFile": "../../captures-review/20-clarifying-questions-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T13:52:43.153Z",
+      "width": 1920,
+      "height": 1275,
+      "sha256": "7d4b92ac66fcd4448af68c27918ec9d512a4541cfc378b15eb79232cc7d0815e",
+      "preview": "questions-light.webp",
+      "previewSha256": "ddd8cd84f53dafaa6080cce79601fa04b767cf592051855df5342c5b292a9669"
+    },
+    {
+      "scene": "questions",
+      "sourceScene": "20-clarifying-questions",
+      "file": "questions-dark.png",
+      "sourceFile": "../../captures-review/20-clarifying-questions-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T13:52:44.634Z",
+      "width": 1920,
+      "height": 1275,
+      "sha256": "5b8d3889ee62f4bc76fd83131fb616b07abb2adb1876eb20b05439b7188a7c47",
+      "preview": "questions-dark.webp",
+      "previewSha256": "b869f81dd3d67bca0270c22cbe920539ee6d2509da193a1cf89c9354c62dbee1"
+    },
+    {
+      "scene": "models",
+      "sourceScene": "21-model-and-thinking-choice",
+      "file": "models-light.png",
+      "sourceFile": "../../captures-review/21-model-and-thinking-choice-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:18:39.597Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "c3d917ff12bbe1da9536e0330a5900921cf124ca435f2f3c511ddc7bc136ea5f",
+      "preview": "models-light.webp",
+      "previewSha256": "e2e0c939338e4130c5af5ef6f9f3799b0dbfd755fe78282330b30e966889aad2"
+    },
+    {
+      "scene": "models",
+      "sourceScene": "21-model-and-thinking-choice",
+      "file": "models-dark.png",
+      "sourceFile": "../../captures-review/21-model-and-thinking-choice-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:18:41.093Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "1ee15ef84b365fd7c596cf29deddc34865542d88c8444f003b52fa26273dc70e",
+      "preview": "models-dark.webp",
+      "previewSha256": "c2a297ce07bed4fd5baa6a57313d514d19bcaa314518dd6d0b924cd03fbdec58"
+    },
+    {
+      "scene": "handoff",
+      "sourceScene": "02-team-delegation-and-approval",
+      "file": "handoff-light.png",
+      "sourceFile": "../../captures-review/02-team-delegation-and-approval-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T15:59:07.753Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "05504042ee0b0efa9f26c6efe74e898e91a7f1a501d104a360483c3163375974",
+      "preview": "handoff-light.webp",
+      "previewSha256": "7638830f3f9525fbe1b20daa3ad68d4ae58aa2f1227cdbac23d58d574f0ed50d"
+    },
+    {
+      "scene": "handoff",
+      "sourceScene": "02-team-delegation-and-approval",
+      "file": "handoff-dark.png",
+      "sourceFile": "../../captures-review/02-team-delegation-and-approval-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T15:59:10.783Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "92049163ed100231271c327f92b2c29014029e72cfae05994babfa174aca2aef",
+      "preview": "handoff-dark.webp",
+      "previewSha256": "c8b8e982895babf76fb584f93cf05797c3ce99bec137d3409ca72d9ed527897a"
+    },
+    {
+      "scene": "document-approval",
+      "sourceScene": "04-document-execution-approval",
+      "file": "document-approval-light.png",
+      "sourceFile": "../../captures-review/04-document-execution-approval-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:25:55.095Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "af43b7ed805e8e2ec4c0297513a89cddce0155a54da004c4e1f9502be9ff1742",
+      "preview": "document-approval-light.webp",
+      "previewSha256": "a0fbbccb0807c388c3f9c96ca5c6eb9e79e763d2dd056768907cd31cb6cd5b53"
+    },
+    {
+      "scene": "document-approval",
+      "sourceScene": "04-document-execution-approval",
+      "file": "document-approval-dark.png",
+      "sourceFile": "../../captures-review/04-document-execution-approval-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:25:56.580Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "5eee7d0c1f622de25fe8e361761a84fb2e70d7d24865cd26ca107bb2cecb90ba",
+      "preview": "document-approval-dark.webp",
+      "previewSha256": "5a530aea219ab26de2980c79ee1fb9154a5945168cc6a71ed8ef5252b8963f6d"
+    },
+    {
+      "scene": "notebook-approval",
+      "sourceScene": "15-marimo-notebook-write-approval",
+      "file": "notebook-approval-light.png",
+      "sourceFile": "../../captures-review/15-marimo-notebook-write-approval-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-16T10:22:32.138Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "e769cbf279b2ac46ff2ec5eda2d9beb8093a71a010a60cb6339b62ad8f75e067",
+      "preview": "notebook-approval-light.webp",
+      "previewSha256": "4d55d62a24d341aa0e2addb6249caa6eba58e4ebd97e185225d5c991e45e3d8c"
+    },
+    {
+      "scene": "notebook-approval",
+      "sourceScene": "15-marimo-notebook-write-approval",
+      "file": "notebook-approval-dark.png",
+      "sourceFile": "../../captures-review/15-marimo-notebook-write-approval-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-16T10:22:33.601Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "8c992b7f246daabd07a1dcd6a15f0ee5aed4187fe6fd7f69a6120d67a63d97c5",
+      "preview": "notebook-approval-dark.webp",
+      "previewSha256": "431d9e76eed03072712db16dea8b5f7791bf938308b8c42dc316583534ed4d7d"
+    },
+    {
+      "scene": "persistent-browser",
+      "sourceScene": "26-persistent-browser-google-maps",
+      "file": "persistent-browser-light.png",
+      "sourceFile": "../../captures-review/26-persistent-browser-google-maps-light.png",
+      "theme": "light",
+      "capturedAt": "2026-10-19T02:55:14.851Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "e81a96239c7db0867c134123eb086b422582c9904f1cc2901df52dea3f2f1440",
+      "preview": "persistent-browser-light.webp",
+      "previewSha256": "cc78cfcf4bca45ac6948f926080e8f1bf29ecf7fe1ceb0b4850c8d55f7f7893b"
+    },
+    {
+      "scene": "persistent-browser",
+      "sourceScene": "26-persistent-browser-google-maps",
+      "file": "persistent-browser-dark.png",
+      "sourceFile": "../../captures-review/26-persistent-browser-google-maps-dark.png",
+      "theme": "dark",
+      "capturedAt": "2026-10-19T02:55:16.277Z",
+      "width": 2160,
+      "height": 1500,
+      "sha256": "a08501d431766203478c399f7079059ca2ccb2fe32f4d4666c5343083b917dbc",
+      "preview": "persistent-browser-dark.webp",
+      "previewSha256": "2940e4a2e6081e1f076845f04c418c1dfbd16c8e99c14ea68ae6c31b17336ee7"
+    }
+  ]
+}

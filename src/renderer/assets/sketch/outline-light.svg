@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Fixed nine-slice pen contour: corners and stroke weight do not stretch
+       with a card's width. Only the gentle waves between corners stretch. -->
+  <path d="M18 3 C30 1.4 42 4.7 55 3 S74 2 83 3.2 C92 2.4 97.2 7.6 96.5 17 C98.1 31 94.6 46 96.4 61 S97.5 77 96.2 84 C97.1 93 91.4 97.4 83 96.7 C68 95 53 98.6 39 96.5 S24 95.6 17 96.7 C7.5 97.2 2.3 91.6 3.3 83 C1.6 69 5 54 3.1 39 S2.1 24 3.2 17 C2.5 8.1 7.7 2.4 18 3 Z"
+        fill="none" stroke="#4c584f" stroke-opacity=".88" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

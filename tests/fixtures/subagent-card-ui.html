@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PiKins subagent UI check</title>
+  <link rel="stylesheet" href="../../dist/renderer/style.css">
+  <style>
+    html,body{height:100%;overflow:auto}body{display:block;margin:0;font-family:Inter,sans-serif;background:var(--canvas);color:var(--ink)}
+    main{width:min(880px,calc(100% - 48px));margin:48px auto;display:flex;flex-direction:column;gap:24px}
+    #cards{display:flex;flex-direction:column;gap:14px}.message.user .bubble{font-size:17px}.fixture-note{font-size:12px;color:var(--soft);letter-spacing:.02em}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="message user"><div class="bubble">What's in this workspace? Use explore subagent.</div></div>
+    <section id="cards" aria-label="Delegated work"></section>
+  </main>
+  <script type="module">
+    import { SubagentCard } from '../../dist/renderer/agents/subagent-card.js';
+    import { startSubagent, finishSubagent, describeSubagentAction } from '../../dist/shared/agents/subagent-progress.js';
+    const root = document.getElementById('cards'), card = new SubagentCard(); root.append(card.element);
+    const now = Date.now(), progress = startSubagent('visual-explore', 'explore', 'Inspect the workspace structure and explain the main application modules.', now - 17000);
+    progress.actions = [
+      {id:'list',...describeSubagentAction('list_files',{path:'.'}),state:'completed',startedAt:now-16000,finishedAt:now-15000},
+      {id:'read-package',...describeSubagentAction('read_file',{path:'package.json'}),state:'completed',startedAt:now-14000,finishedAt:now-13000},
+      {id:'read-engine',...describeSubagentAction('read_file',{path:'src/main/agents/engine.ts'}),state:'running',startedAt:now-4000},
+    ];
+    card.update(progress);
+    window.fixture = {card,progress,finishSubagent,describeSubagentAction,SubagentCard,root};
+  </script>
+</body>
+</html>

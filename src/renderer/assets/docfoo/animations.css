@@ -1,0 +1,109 @@
+.docfoo-knowledge-scene .face,.docfoo-scan-scene .face{fill:var(--mask-feature-color,currentColor)}
+.docfoo-scan-scene .face-line{stroke:var(--mask-feature-color,currentColor)}
+.docfoo-knowledge-scene .mask-contours>g,.docfoo-knowledge-scene .mask-contours>line,
+.docfoo-scan-scene .mask-contours>g,.docfoo-scan-scene .mask-contours>line,
+.docfoo-scan-scene .face-line circle{stroke-width:8}
+.docfoo-knowledge-scene .face>.eye,.docfoo-scan-scene .face>.eye{stroke:var(--mask-feature-color,currentColor);stroke-width:4;stroke-linejoin:round}
+
+.docfoo-knowledge-scene .chip{
+  transform-box:fill-box;transform-origin:center;
+  animation:4.2s cubic-bezier(.22,.61,.36,1) infinite both;
+}
+.docfoo-knowledge-scene .chip--l{animation-name:docfoo-knowledge-chip-left}
+.docfoo-knowledge-scene .chip--r{animation-name:docfoo-knowledge-chip-right;animation-delay:.12s}
+.docfoo-knowledge-scene .chip--2{animation-delay:.15s}
+.docfoo-knowledge-scene .chip--3{animation-delay:.3s}
+.docfoo-knowledge-scene .chip--4{animation-delay:.45s}
+@keyframes docfoo-knowledge-chip-left{
+  0%{transform:translate(-36px,58px) scale(.25);opacity:0}
+  16%{opacity:1}
+  30%,72%{transform:translate(0,0) scale(1);opacity:1}
+  82%,100%{transform:translate(-6px,-26px) scale(.94);opacity:0}
+}
+@keyframes docfoo-knowledge-chip-right{
+  0%{transform:translate(36px,58px) scale(.25);opacity:0}
+  16%{opacity:1}
+  30%,72%{transform:translate(0,0) scale(1);opacity:1}
+  82%,100%{transform:translate(6px,-26px) scale(.94);opacity:0}
+}
+.docfoo-knowledge-scene .link{
+  fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;
+  stroke-dasharray:1;stroke-dashoffset:0;
+  animation:docfoo-knowledge-link 4.2s ease-out .2s infinite both;
+}
+@keyframes docfoo-knowledge-link{
+  0%,26%{stroke-dashoffset:1;opacity:1}
+  44%,72%{stroke-dashoffset:0;opacity:1}
+  80%,100%{stroke-dashoffset:0;opacity:0}
+}
+.docfoo-knowledge-scene .pulse{
+  transform-box:fill-box;transform-origin:center;opacity:0;
+  animation:docfoo-knowledge-pulse 4.2s ease-out infinite both;
+}
+@keyframes docfoo-knowledge-pulse{
+  0%,34%{transform:scale(.3);opacity:0}
+  42%{transform:scale(.55);opacity:.9}
+  60%,100%{transform:scale(2.4);opacity:0}
+}
+.docfoo-knowledge-scene .spark{
+  transform-box:fill-box;transform-origin:center;opacity:0;
+  animation:docfoo-knowledge-spark 4.2s ease-in-out infinite both;
+}
+@keyframes docfoo-knowledge-spark{
+  0%,40%,100%{transform:scale(.2) rotate(-30deg);opacity:0}
+  48%,62%{transform:scale(1) rotate(0deg);opacity:1}
+  74%{transform:scale(.35) rotate(20deg);opacity:0}
+}
+
+.docfoo-scan-scene .doc{
+  transform-box:fill-box;transform-origin:center;
+  animation:docfoo-scan-rise 4.2s cubic-bezier(.33,0,.2,1) infinite both;
+}
+.docfoo-scan-scene .doc--2{animation-delay:1.4s}
+.docfoo-scan-scene .doc--3{animation-delay:2.8s}
+@keyframes docfoo-scan-rise{
+  0%{transform:translateY(14px) scale(.62) rotate(-8deg);opacity:0}
+  12%{opacity:1}
+  55%{transform:translateY(-120px) scale(.92) rotate(4deg);opacity:1}
+  100%{transform:translateY(-255px) scale(1) rotate(-5deg);opacity:0}
+}
+.docfoo-scan-scene .lid{
+  transform-box:view-box;transform-origin:110px 118px;
+  animation:docfoo-scan-lid 4.2s ease-in-out infinite;
+}
+@keyframes docfoo-scan-lid{
+  0%,100%{transform:rotate(-15deg)}
+  50%{transform:rotate(-22deg)}
+}
+.docfoo-scan-scene .beam{opacity:0;animation:docfoo-scan-beam 1.4s ease-in-out infinite}
+@keyframes docfoo-scan-beam{
+  0%{transform:translateY(-20px);opacity:0}
+  12%,88%{opacity:.5}
+  100%{transform:translateY(300px);opacity:0}
+}
+.docfoo-scan-scene .glint{opacity:0;animation:docfoo-scan-glint 4.2s ease-in-out infinite}
+@keyframes docfoo-scan-glint{
+  0%,18%{transform:translateX(-70px);opacity:0}
+  24%{opacity:.85}
+  36%,100%{transform:translateX(70px);opacity:0}
+}
+
+.docfoo-knowledge-scene .eye,.docfoo-scan-scene .eye{
+  transform-box:fill-box;transform-origin:center;
+  animation:docfoo-mask-blink 4.2s ease-in-out infinite;
+}
+@keyframes docfoo-mask-blink{
+  0%,40%,52%,100%{transform:scaleY(1)}
+  46%{transform:scaleY(.12)}
+}
+.docfoo-knowledge-scene .smile,.docfoo-scan-scene .smile{
+  transform-box:fill-box;transform-origin:center;
+  animation:docfoo-mask-smile 4.2s ease-in-out infinite;
+}
+@keyframes docfoo-mask-smile{
+  0%,100%{transform:scaleX(1) translateY(0)}
+  50%{transform:scaleX(1.03) translateY(-1px)}
+}
+
+:root[data-animations=off] .docfoo-heading-art *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.docfoo-heading-art *{animation:none!important}}

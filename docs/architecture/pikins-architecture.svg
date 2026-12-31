@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4600" height="5660" viewBox="0 0 4600 5660" role="img" aria-labelledby="architecture-title architecture-description">
+<title id="architecture-title">PiKins radial codebase architecture</title>
+<desc id="architecture-description">PiKins architecture at commit 6d5a94d. Center: Electron main, Engine, Store and IPC. Ten radial groups show source folders and their connections. Execution labels identify main-process async tasks, worker threads, Chromium views, subprocesses and remote services. The footer lists workers, data files, permissions and lifecycle operations.</desc>
+<defs>
+  <style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,Liberation Mono,monospace}.path{font-family:Consolas,Liberation Mono,monospace}</style>
+  <filter id="shadow" x="-12%" y="-12%" width="124%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#132a46" flood-opacity="0.07"/></filter>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+</defs>
+<rect x="0" y="0" width="4600" height="5660" rx="0" fill="#f8fafc" stroke="none" />
+<text x="140" y="135" font-size="80" fill="#0f172a" font-weight="750" text-anchor="start">PiKins</text>
+<text x="545" y="135" font-size="54" fill="#475569" font-weight="600" text-anchor="start">ARCHITECTURE</text>
+<rect x="3780" y="83" width="206.56" height="34" rx="9" fill="#e2e8f0" stroke="none" />
+<text x="3794" y="107" font-size="24" fill="#334155" font-weight="700" text-anchor="start">CODE 6d5a94d</text>
+<text x="140" y="201" font-size="32" fill="#475569" font-weight="400" text-anchor="start">Windows Electron app • Pi SDK • source folders, execution, storage and permissions</text>
+<text x="140" y="264" font-size="30" fill="#334155" font-weight="600" text-anchor="start">Center: main process. Inner ring: execution. Outer ring: source folders. Numbered links connect feature groups.</text>
+<circle cx="2300" cy="2420" r="1925" fill="#ffffff" stroke="#dfe7f0" stroke-width="2"/>
+<path d="M 1934.5353690965792 1224.6190550462056 L 1741.570043979573 593.4579161106021 A 1910 1910 0 0 1 2858.429956020427 593.4579161106024 L 2665.464630903421 1224.6190550462056 A 1250 1250 0 0 0 1934.5353690965792 1224.6190550462056 Z" fill="#fff0f3" opacity="0.72"/>
+<path d="M 2706.960193071446 1238.1017805008541 L 2921.8351750131696 614.0595206053051 A 1910 1910 0 0 1 3825.3938241903293 1270.5333057795879 L 3298.294387559116 1667.7312210599398 A 1250 1250 0 0 0 2706.960193071446 1238.1017805008541 Z" fill="#f4effc" opacity="0.72"/>
+<path d="M 3323.9400553612395 1703.0294545611923 L 3864.580404591974 1324.469006569502 A 1910 1910 0 0 1 4209.709097748708 2386.6659037047884 L 3549.809618945489 2398.1844919533955 A 1250 1250 0 0 0 3323.9400553612395 1703.0294545611923 Z" fill="#eef6ff" opacity="0.72"/>
+<path d="M 3549.809618945489 2441.8155080466045 L 4209.709097748708 2453.3340962952116 A 1910 1910 0 0 1 3864.580404591974 3515.530993430498 L 3323.9400553612395 3136.9705454388077 A 1250 1250 0 0 0 3549.809618945489 2441.8155080466045 Z" fill="#edf9f5" opacity="0.72"/>
+<path d="M 3298.294387559116 3172.26877894006 L 3825.3938241903293 3569.466694220412 A 1910 1910 0 0 1 2921.8351750131696 4225.940479394695 L 2706.960193071446 3601.898219499146 A 1250 1250 0 0 0 3298.294387559116 3172.26877894006 Z" fill="#fff8e8" opacity="0.72"/>
+<path d="M 2665.464630903421 3615.3809449537944 L 2858.429956020427 4246.542083889398 A 1910 1910 0 0 1 1741.570043979573 4246.542083889398 L 1934.5353690965792 3615.3809449537944 A 1250 1250 0 0 0 2665.464630903421 3615.3809449537944 Z" fill="#fff3e9" opacity="0.72"/>
+<path d="M 1893.0398069285545 3601.898219499146 L 1678.1648249868313 4225.940479394695 A 1910 1910 0 0 1 774.6061758096705 3569.466694220412 L 1301.7056124408837 3172.26877894006 A 1250 1250 0 0 0 1893.0398069285545 3601.898219499146 Z" fill="#eaf9fa" opacity="0.72"/>
+<path d="M 1276.0599446387605 3136.970545438808 L 735.419595408026 3515.5309934304987 A 1910 1910 0 0 1 390.29090225129266 2453.3340962952116 L 1050.190381054511 2441.8155080466045 A 1250 1250 0 0 0 1276.0599446387605 3136.970545438808 Z" fill="#eff8ef" opacity="0.72"/>
+<path d="M 1050.190381054511 2398.184491953396 L 390.29090225129266 2386.665903704789 A 1910 1910 0 0 1 735.4195954080253 1324.4690065695024 L 1276.05994463876 1703.0294545611928 A 1250 1250 0 0 0 1050.190381054511 2398.184491953396 Z" fill="#fff0f6" opacity="0.72"/>
+<path d="M 1301.7056124408837 1667.7312210599398 L 774.6061758096703 1270.5333057795883 A 1910 1910 0 0 1 1678.1648249868308 614.0595206053049 L 1893.0398069285543 1238.101780500854 A 1250 1250 0 0 0 1301.7056124408837 1667.7312210599398 Z" fill="#f0f2ff" opacity="0.72"/>
+<circle cx="2300" cy="2420" r="790" fill="none" stroke="#d9e2ed" stroke-width="2" stroke-dasharray="10 16"/>
+<circle cx="2300" cy="2420" r="1210" fill="none" stroke="#d9e2ed" stroke-width="2" stroke-dasharray="10 16"/>
+<circle cx="2300" cy="2420" r="1500" fill="none" stroke="#d9e2ed" stroke-width="2" stroke-dasharray="10 16"/>
+<path d="M 2300 1738 L 2300 1000" fill="none" stroke="#be3150" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 2700.8695420634667 1868.2504098362858 L 3134.655058255312 1271.1958679875747" fill="none" stroke="#7751b4" stroke-width="5" opacity="0.8" stroke-dasharray="16 12" marker-end="url(#arrow)"/>
+<path d="M 2948.6205441132947 2209.250409836286 L 3650.5002531391183 1981.1958679875747" fill="none" stroke="#246baa" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 2948.6205441132947 2630.749590163714 L 3650.5002531391183 2858.8041320124253" fill="none" stroke="#24806d" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 2700.8695420634667 2971.749590163714 L 3134.655058255312 3568.8041320124253" fill="none" stroke="#8a6117" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 2300 3102 L 2300 3840" fill="none" stroke="#9b5e32" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 1899.1304579365333 2971.749590163714 L 1465.3449417446882 3568.8041320124253" fill="none" stroke="#267f89" stroke-width="5" opacity="0.8" marker-end="url(#arrow)"/>
+<path d="M 1651.3794558867053 2630.7495901637144 L 949.4997468608819 2858.8041320124253" fill="none" stroke="#477950" stroke-width="5" opacity="0.8" stroke-dasharray="16 12" marker-end="url(#arrow)"/>
+<path d="M 1651.3794558867053 2209.2504098362856 L 949.4997468608819 1981.1958679875743" fill="none" stroke="#aa496e" stroke-width="5" opacity="0.8" stroke-dasharray="16 12" marker-end="url(#arrow)"/>
+<path d="M 1899.1304579365333 1868.250409836286 L 1465.344941744688 1271.1958679875747" fill="none" stroke="#5864a1" stroke-width="5" opacity="0.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<g id="core"><circle cx="2300" cy="2420" r="685" fill="#ffffff" stroke="#c6d4e6" stroke-width="5" filter="url(#shadow)"/>
+<circle cx="2300" cy="2420" r="659" fill="none" stroke="#be3150" stroke-width="3" stroke-dasharray="10 9"/>
+<text x="2300" y="1917" font-size="34" fill="#334155" font-weight="750" text-anchor="middle">ELECTRON MAIN PROCESS</text>
+<text x="2300" y="1978" font-size="35" fill="#475569" font-weight="600" text-anchor="middle" class="mono">bootstrap.ts → main.ts</text>
+<text x="2300" y="2080" font-size="88" fill="#0f172a" font-weight="800" text-anchor="middle">ENGINE</text>
+<text x="2300" y="2138" font-size="34" fill="#475569" font-weight="500" text-anchor="middle" class="mono">main/agents/engine.ts</text>
+<text x="2300" y="2212" font-size="40" fill="#0f172a" font-weight="650" text-anchor="middle">Shared Pi ModelRuntime</text>
+<text x="2300" y="2271" font-size="32" fill="#334155" font-weight="500" text-anchor="middle">Persistent Pi session per ordinary bot</text>
+<text x="2300" y="2319" font-size="28" fill="#475569" font-weight="500" text-anchor="middle">DocFoo: CLI queries and model sidecar</text>
+<line x1="1820" y1="2362" x2="2780" y2="2362" stroke="#dbe3ee" stroke-width="2"/>
+<rect x="1812" y="2396" width="304" height="133" rx="18" fill="#f8fafc" stroke="#dbe3ee" />
+<text x="1964" y="2446" font-size="33" fill="#24806d" font-weight="700" text-anchor="middle">Store</text>
+<text x="1964" y="2489" font-size="23" fill="#475569" font-weight="500" text-anchor="middle">profile transactions</text>
+<rect x="2148" y="2396" width="304" height="133" rx="18" fill="#f8fafc" stroke="#dbe3ee" />
+<text x="2300" y="2446" font-size="33" fill="#be3150" font-weight="700" text-anchor="middle">Permissions</text>
+<text x="2300" y="2489" font-size="23" fill="#475569" font-weight="500" text-anchor="middle">approval / Q&amp;A / scope</text>
+<rect x="2484" y="2396" width="304" height="133" rx="18" fill="#f8fafc" stroke="#dbe3ee" />
+<text x="2636" y="2446" font-size="33" fill="#5864a1" font-weight="700" text-anchor="middle">IPC router</text>
+<text x="2636" y="2489" font-size="23" fill="#475569" font-weight="500" text-anchor="middle">actions ↔ view updates</text>
+<text x="2300" y="2590" font-size="30" fill="#334155" font-weight="500" text-anchor="middle">Each bot serializes turns; bots remain independent.</text>
+<text x="2300" y="2640" font-size="30" fill="#334155" font-weight="500" text-anchor="middle">Task events → coalesced views → renderer frame</text>
+<text x="2300" y="2690" font-size="30" fill="#334155" font-weight="500" text-anchor="middle">Approvals / answers suspend only the owning work.</text>
+<rect x="1870" y="2735" width="860" height="143" rx="18" fill="#fff2f4" stroke="#efc0c9" />
+<text x="2300" y="2782" font-size="28" fill="#a52946" font-weight="750" text-anchor="middle">CRITICAL OPERATIONS</text>
+<text x="2300" y="2825" font-size="29" fill="#7e3043" font-weight="500" text-anchor="middle">Profile integrity • authenticated IPC • consent</text>
+<text x="2300" y="2866" font-size="29" fill="#7e3043" font-weight="500" text-anchor="middle">Process termination • update / restore</text>
+<text x="2300" y="2941" font-size="28" fill="#475569" font-weight="600" text-anchor="middle">Stop cancels pending work; completed effects remain.</text>
+</g>
+<g id="execution-01" data-panel="execution-01" transform="translate(2025 1320)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#fff0f3" stroke="#be3150" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#be3150" font-weight="750" text-anchor="start">STARTUP + SHUTDOWN</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Core validation → renderer load → ready</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Then scheduler/sweeper + optional services</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Failed required cleanup blocks Quit.</text>
+</g>
+<g id="execution-02" data-panel="execution-02" transform="translate(2606.9073997695486 1509.073175568802)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#f4effc" stroke="#7751b4" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#7751b4" font-weight="750" text-anchor="start">AGENT SESSIONS (IN-PROCESS)</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Persistent Pi host/session per ordinary bot</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Chief detached tasks + scheduled turns</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Subagents: fresh in-memory Pi sessions</text>
+</g>
+<g id="execution-03" data-panel="execution-03" transform="translate(2966.545951132202 2004.073175568802)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#eef6ff" stroke="#246baa" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#246baa" font-weight="750" text-anchor="start">HISTORY + ARCHIVE WORKERS</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">history-worker: reused, lazy read-only index</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">compaction-worker: per-bot archive staging</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Model compaction + extraction: main process</text>
+</g>
+<g id="execution-04" data-panel="execution-04" transform="translate(2966.545951132202 2615.926824431198)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#edf9f5" stroke="#24806d" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#24806d" font-weight="750" text-anchor="start">SQLITE WRITER + SNAPSHOT JOBS</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">profile-worker: one connection per Store</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">backup-worker: short-lived archive job</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Backup locks writes; idle/flush required.</text>
+</g>
+<g id="execution-05" data-panel="execution-05" transform="translate(2606.9073997695486 3110.926824431198)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#fff8e8" stroke="#8a6117" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#8a6117" font-weight="750" text-anchor="start">WEB VIEWS + SUBPROCESSES</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Browser tabs: sandboxed WebContentsViews</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Annotation preload: isolated, narrow messages</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Project tasks: owned OS subprocess groups</text>
+</g>
+<g id="execution-06" data-panel="execution-06" transform="translate(2025 3300)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#fff3e9" stroke="#9b5e32" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#9b5e32" font-weight="750" text-anchor="start">THREADED CODEC + SHARED PYTHON</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">media-worker: per-job decode / WASM codec</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">documents.py / marimo-launch.py: subprocesses</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Approved Python / shell run with OS access.</text>
+</g>
+<g id="execution-07" data-panel="execution-07" transform="translate(1443.0926002304518 3110.926824431198)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#eaf9fa" stroke="#267f89" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#267f89" font-weight="750" text-anchor="start">DOCFOO CLI + MODEL SIDECAR</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Scan/index/query; verified Stop + deadlines</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Home .docfoo library is outside app profile.</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Notes/comments local; replay assets portable.</text>
+</g>
+<g id="execution-08" data-panel="execution-08" transform="translate(1083.454048867798 2615.926824431198)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#eff8ef" stroke="#477950" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#477950" font-weight="750" text-anchor="start">INTEGRATION SERVICES</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Remote API calls run asynchronously in main.</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Marimo editor: isolated view, no app preload</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Catalogue discovery runs after core startup.</text>
+</g>
+<g id="execution-09" data-panel="execution-09" transform="translate(1083.454048867798 2004.0731755688016)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#fff0f6" stroke="#aa496e" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#aa496e" font-weight="750" text-anchor="start">MODEL I/O + PERMISSIONS</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Remote HTTPS / local model endpoint calls</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Permission grants scoped to executing bot</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Transcription → selected chat draft</text>
+</g>
+<g id="execution-10" data-panel="execution-10" transform="translate(1443.0926002304514 1509.073175568802)">
+<rect x="0" y="0" width="550" height="220" rx="26" fill="#f0f2ff" stroke="#5864a1" data-boundary="true"/>
+<text x="24" y="40" font-size="23" fill="#5864a1" font-weight="750" text-anchor="start">RENDERER + PRELOAD</text>
+<text x="24" y="89" font-size="22" fill="#334155" font-weight="400" text-anchor="start">No Node integration; sandbox + isolation</text>
+<text x="24" y="132" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Commands → preload → main IPC action router</text>
+<text x="24" y="175" font-size="22" fill="#334155" font-weight="400" text-anchor="start">Main → full view / deltas → UI animation frame</text>
+</g>
+<g id="area-01" data-panel="area-01" transform="translate(1930 412.5)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#be3150" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#be3150" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#be3150" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">01</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">APP LIFECYCLE + IPC</text>
+<rect x="34" y="79" width="240.04" height="34" rx="9" fill="#fff0f3" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#be3150" font-weight="700" text-anchor="start">STARTUP / SHUTDOWN</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#be3150" font-weight="600" text-anchor="start" class="path">main/app/ · main/app/updates/</text>
+<text x="34" y="229" font-size="25" fill="#be3150" font-weight="600" text-anchor="start" class="path">main/ipc/ · bootstrap.ts · main.ts</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Early shell paints before backend imports.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Readiness gates work until core setup ends.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Tray close hides; explicit Quit drains work.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Verified update + restore have exclusive gates.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/app/; preload/preload.cts</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/app/ · shared/contracts/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#fff0f3" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#be3150" font-weight="600" text-anchor="start">Links: all areas; →04 flush; →06/07 terminate</text>
+</g>
+<g id="area-02" data-panel="area-02" transform="translate(2920.4181501128173 734.3063644782135)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#7751b4" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#7751b4" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#7751b4" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">02</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">AGENTS + TEAM COORDINATION</text>
+<rect x="34" y="79" width="240.04" height="34" rx="9" fill="#f4effc" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#7751b4" font-weight="700" text-anchor="start">ASYNC / IN-PROCESS</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#7751b4" font-weight="600" text-anchor="start" class="path">main/agents/</text>
+<text x="34" y="229" font-size="25" fill="#7751b4" font-weight="600" text-anchor="start" class="path">engine · collaboration · chief-inbox</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">One serialized turn queue per ordinary bot.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Different bots can execute independently.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Chief dispatches; inbox reports results later.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Routines; Q&amp;A; fresh Explore/Work sessions.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/agents/ · renderer/sidebar/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/agents/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#f4effc" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#7751b4" font-weight="600" text-anchor="start">Links: →03 chat · →09 models/tools · →07 dfq</text>
+</g>
+<g id="area-03" data-panel="area-03" transform="translate(3532.5302299573336 1576.8063644782137)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#246baa" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#246baa" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#246baa" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">03</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">CHAT + HISTORY + MEMORY</text>
+<rect x="34" y="79" width="204.7" height="34" rx="9" fill="#eef6ff" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">ASYNC + WORKERS</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#246baa" font-weight="600" text-anchor="start" class="path">main/chat/ · chat/history/</text>
+<text x="34" y="229" font-size="25" fill="#246baa" font-weight="600" text-anchor="start" class="path">chat/compaction/ · chat/memory/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Messages, responses, usage and query editing.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Paged history reads do not wake Pi sessions.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Snapshot compaction is a tool-free model call.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Memory learning: durable outbox, at most 2.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/chat/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/chat/ · chat/memory/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#eef6ff" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#246baa" font-weight="600" text-anchor="start">Links: →04 profile + JSONL · →10 view deltas</text>
+</g>
+<g id="area-04" data-panel="area-04" transform="translate(3532.5302299573336 2618.1936355217863)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#24806d" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#24806d" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#24806d" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">04</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">PROFILE + BACKUP / RESTORE</text>
+<rect x="34" y="79" width="240.04" height="34" rx="9" fill="#edf9f5" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#24806d" font-weight="700" text-anchor="start">SQLITE / SNAPSHOTS</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#24806d" font-weight="600" text-anchor="start" class="path">main/storage/ · main/backup/</text>
+<text x="34" y="229" font-size="25" fill="#24806d" font-weight="600" text-anchor="start" class="path">main/integrations/koofr/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Store serializes profile changes and commits.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">pikins.sqlite: WAL + FULL durability.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">JSONL checkpoints + chat files stay separate.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Restore stages, validates and journals swaps.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/integrations/koofr/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/backup/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#edf9f5" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#24806d" font-weight="600" text-anchor="start">Links: all producers → Store; →08 WebDAV</text>
+</g>
+<g id="area-05" data-panel="area-05" transform="translate(2920.4181501128173 3460.6936355217867)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#8a6117" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#8a6117" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#8a6117" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">05</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">BROWSER + WORKSPACE TOOLS</text>
+<rect x="34" y="79" width="228.26" height="34" rx="9" fill="#fff8e8" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#8a6117" font-weight="700" text-anchor="start">WEB VIEWS / SHELL</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#8a6117" font-weight="600" text-anchor="start" class="path">main/browser/ · browser/tools/</text>
+<text x="34" y="229" font-size="25" fill="#8a6117" font-weight="600" text-anchor="start" class="path">main/workspace/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Per-bot Chromium partitions and tab views.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Untrusted pages never get app IPC access.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Local HTML picker; private / paused gates.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Workspace file authorization + supervised shell.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/browser/; preload/browser/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/browser/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#fff8e8" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#8a6117" font-weight="600" text-anchor="start">Links: →02 tools · →06 process ownership</text>
+</g>
+<g id="area-06" data-panel="area-06" transform="translate(1930 3782.5)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#9b5e32" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#9b5e32" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#9b5e32" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">06</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">MEDIA + DOCUMENTS + PYTHON</text>
+<rect x="34" y="79" width="251.82" height="34" rx="9" fill="#fff3e9" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#9b5e32" font-weight="700" text-anchor="start">WORKER / SUBPROCESS</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#9b5e32" font-weight="600" text-anchor="start" class="path">main/media/ · main/documents/</text>
+<text x="34" y="229" font-size="25" fill="#9b5e32" font-weight="600" text-anchor="start" class="path">main/runtime/ · runtime/python/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Chat images/files: scoped IDs + retained assets.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Media codec serializes short-lived worker jobs.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Documents + Marimo share one Python venv.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">PDF OCR: tool-free model calls; up to 4 readers.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/media/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/media/ · shared/documents/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#fff3e9" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#9b5e32" font-weight="600" text-anchor="start">Links: →04 retained assets · →08 notebooks</text>
+</g>
+<g id="area-07" data-panel="area-07" transform="translate(939.5818498871829 3460.6936355217867)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#267f89" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#267f89" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#267f89" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">07</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">DOCFOO DOCUMENT RETRIEVAL</text>
+<rect x="34" y="79" width="275.38" height="34" rx="9" fill="#eaf9fa" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#267f89" font-weight="700" text-anchor="start">OPTIONAL / SUBPROCESS</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#267f89" font-weight="600" text-anchor="start" class="path">main/docfoo/</text>
+<text x="34" y="229" font-size="25" fill="#267f89" font-weight="600" text-anchor="start" class="path">CLI connection · process · study · replay</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Locked retrieval teammate; no Pi agent loop.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">CLI + model sidecar use owned process trees.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Workspace jobs share a FIFO reservation.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Managed study batch: up to 3 read-only queries.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/docfoo/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/docfoo/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#eaf9fa" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#267f89" font-weight="600" text-anchor="start">Links: →09 model transport · →02/08 callers</text>
+</g>
+<g id="area-08" data-panel="area-08" transform="translate(327.46977004266637 2618.1936355217867)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#477950" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#477950" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#477950" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">08</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">APP INTEGRATIONS</text>
+<rect x="34" y="79" width="287.16" height="34" rx="9" fill="#eff8ef" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#477950" font-weight="700" text-anchor="start">ASYNC NETWORK + PYTHON</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#477950" font-weight="600" text-anchor="start" class="path">main/integrations/</text>
+<text x="34" y="229" font-size="25" fill="#477950" font-weight="600" text-anchor="start" class="path">composio/ · telegram/ · koofr/ · marimo/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Composio: SDK / MCP, per-bot tool grants.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Telegram: HTTPS polling; Chief or direct dfq.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Koofr: manual encrypted snapshots / WebDAV.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Marimo: one notebook runtime + local HTTP.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/integrations/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Contracts: shared/integrations/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#eff8ef" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#477950" font-weight="600" text-anchor="start">Links: →02 Chief · →04 backup · →06 Python</text>
+</g>
+<g id="area-09" data-panel="area-09" transform="translate(327.46977004266637 1576.806364478213)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#aa496e" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#aa496e" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#aa496e" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">09</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">MODELS + TOOLS + PERMISSIONS</text>
+<rect x="34" y="79" width="310.71999999999997" height="34" rx="9" fill="#fff0f6" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#aa496e" font-weight="700" text-anchor="start">MODEL APIS / PERMISSIONS</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#aa496e" font-weight="600" text-anchor="start" class="path">main/providers/ · main/security/</text>
+<text x="34" y="229" font-size="25" fill="#aa496e" font-weight="600" text-anchor="start" class="path">main/speech/ · main/skills/ · runtime/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Shared Pi ModelRuntime, auth + model overrides.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Native InferX / Inception / llama.cpp adapters.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Research APIs; OpenRouter transcription.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Approvals gate tools; credentials stay encrypted.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI: renderer/providers/ · settings/ · skills/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">Speech UI; shared/speech/ · security/ · skills/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#fff0f6" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#aa496e" font-weight="600" text-anchor="start">Links: →02 execution · →07 CLI model bridge</text>
+</g>
+<g id="area-10" data-panel="area-10" transform="translate(939.5818498871827 734.3063644782137)">
+<rect x="0" y="0" width="740" height="645" rx="26" fill="#ffffff" stroke="#5864a1" data-boundary="true"/>
+<rect x="0" y="0" width="12" height="645" rx="0" fill="#5864a1" stroke="none" />
+<rect x="34" y="26" width="56.519999999999996" height="34" rx="9" fill="#5864a1" stroke="none" />
+<text x="48" y="50" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">10</text>
+<text x="97" y="53" font-size="30" fill="#0f172a" font-weight="750" text-anchor="start">APP UI + CROSS-PROCESS CONTRACTS</text>
+<rect x="34" y="79" width="240.04" height="34" rx="9" fill="#f0f2ff" stroke="none" />
+<text x="48" y="103" font-size="19" fill="#5864a1" font-weight="700" text-anchor="start">SANDBOXED RENDERER</text>
+<rect x="677" y="79" width="39.78" height="34" rx="9" fill="#ffe4e8" stroke="none" />
+<text x="691" y="103" font-size="19" fill="#a52946" font-weight="700" text-anchor="start">C</text>
+<text x="34" y="153" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">SOURCE FILES</text>
+<text x="34" y="193" font-size="25" fill="#5864a1" font-weight="600" text-anchor="start" class="path">renderer/renderer.ts · renderer/index.html</text>
+<text x="34" y="229" font-size="25" fill="#5864a1" font-weight="600" text-anchor="start" class="path">preload/preload.cts · shared/contracts/</text>
+<line x1="34" y1="247" x2="706" y2="247" stroke="#e2e8f0"/>
+<text x="34" y="291" font-size="27" fill="#334155" font-weight="400" text-anchor="start">DOM UI, avatars, sidebar, dialogs + settings.</text>
+<text x="34" y="335" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Sanitized Markdown; virtualized transcript.</text>
+<text x="34" y="379" font-size="27" fill="#334155" font-weight="400" text-anchor="start">contextBridge exposes only named actions/events.</text>
+<text x="34" y="423" font-size="27" fill="#334155" font-weight="400" text-anchor="start">Views/deltas paint the latest streamed snapshot.</text>
+<text x="34" y="474" font-size="20" fill="#64748b" font-weight="750" text-anchor="start">RENDERER / SHARED</text>
+<text x="34" y="513" font-size="24" fill="#475569" font-weight="500" text-anchor="start">UI infrastructure: components/ · avatars/</text>
+<text x="34" y="549" font-size="24" fill="#475569" font-weight="500" text-anchor="start">styles/ · types/ · assets/; shared/avatars/</text>
+<rect x="24" y="570" width="692" height="53" rx="10" fill="#f0f2ff" stroke="none" />
+<text x="36" y="604" font-size="23" fill="#5864a1" font-weight="600" text-anchor="start">Links: every feature UI ↔ authenticated main IPC</text>
+</g>
+<text x="140" y="4530" font-size="42" fill="#0f172a" font-weight="750" text-anchor="start">WORKER THREADS</text>
+<text x="140" y="4580" font-size="28" fill="#475569" font-weight="400" text-anchor="start">Five Node worker modules. Model calls and network I/O run asynchronously in the main process.</text>
+<g id="worker-0" data-panel="worker-0" transform="translate(140 4620)">
+<rect x="0" y="0" width="838" height="245" rx="26" fill="#ffffff" stroke="#c6d4e6" data-boundary="true"/>
+<rect x="26" y="22" width="181.14" height="34" rx="9" fill="#e8f0fa" stroke="none" />
+<text x="40" y="46" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">WORKER THREAD</text>
+<text x="26" y="99" font-size="29" fill="#0f172a" font-weight="650" text-anchor="start" class="mono">profile-worker.ts</text>
+<text x="26" y="139" font-size="23" fill="#475569" font-weight="500" text-anchor="start" class="mono">storage/profile-writer.ts</text>
+<text x="26" y="181" font-size="23" fill="#246baa" font-weight="650" text-anchor="start">REUSED · one per live Store</text>
+<text x="26" y="220" font-size="25" fill="#334155" font-weight="400" text-anchor="start">SQLite commits + summary queries</text>
+</g>
+<g id="worker-1" data-panel="worker-1" transform="translate(1010 4620)">
+<rect x="0" y="0" width="838" height="245" rx="26" fill="#ffffff" stroke="#c6d4e6" data-boundary="true"/>
+<rect x="26" y="22" width="181.14" height="34" rx="9" fill="#e8f0fa" stroke="none" />
+<text x="40" y="46" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">WORKER THREAD</text>
+<text x="26" y="99" font-size="29" fill="#0f172a" font-weight="650" text-anchor="start" class="mono">history-worker.ts</text>
+<text x="26" y="139" font-size="23" fill="#475569" font-weight="500" text-anchor="start" class="mono">chat/history/history-reader.ts</text>
+<text x="26" y="181" font-size="23" fill="#246baa" font-weight="650" text-anchor="start">REUSED · lazy, read-only</text>
+<text x="26" y="220" font-size="25" fill="#334155" font-weight="400" text-anchor="start">Bounded JSONL history / indexes</text>
+</g>
+<g id="worker-2" data-panel="worker-2" transform="translate(1880 4620)">
+<rect x="0" y="0" width="838" height="245" rx="26" fill="#ffffff" stroke="#c6d4e6" data-boundary="true"/>
+<rect x="26" y="22" width="181.14" height="34" rx="9" fill="#e8f0fa" stroke="none" />
+<text x="40" y="46" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">WORKER THREAD</text>
+<text x="26" y="99" font-size="29" fill="#0f172a" font-weight="650" text-anchor="start" class="mono">compaction-worker.ts</text>
+<text x="26" y="139" font-size="23" fill="#475569" font-weight="500" text-anchor="start" class="mono">chat/compaction/compaction-archive.ts</text>
+<text x="26" y="181" font-size="23" fill="#246baa" font-weight="650" text-anchor="start">SHORT-LIVED · per bot/job</text>
+<text x="26" y="220" font-size="25" fill="#334155" font-weight="400" text-anchor="start">Archive + active checkpoint staging</text>
+</g>
+<g id="worker-3" data-panel="worker-3" transform="translate(2750 4620)">
+<rect x="0" y="0" width="838" height="245" rx="26" fill="#ffffff" stroke="#c6d4e6" data-boundary="true"/>
+<rect x="26" y="22" width="181.14" height="34" rx="9" fill="#e8f0fa" stroke="none" />
+<text x="40" y="46" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">WORKER THREAD</text>
+<text x="26" y="99" font-size="29" fill="#0f172a" font-weight="650" text-anchor="start" class="mono">media-worker.ts</text>
+<text x="26" y="139" font-size="23" fill="#475569" font-weight="500" text-anchor="start" class="mono">media/media.ts</text>
+<text x="26" y="181" font-size="23" fill="#246baa" font-weight="650" text-anchor="start">SHORT-LIVED · serialized codec</text>
+<text x="26" y="220" font-size="25" fill="#334155" font-weight="400" text-anchor="start">Image decode / conversion / WASM</text>
+</g>
+<g id="worker-4" data-panel="worker-4" transform="translate(3620 4620)">
+<rect x="0" y="0" width="838" height="245" rx="26" fill="#ffffff" stroke="#c6d4e6" data-boundary="true"/>
+<rect x="26" y="22" width="181.14" height="34" rx="9" fill="#e8f0fa" stroke="none" />
+<text x="40" y="46" font-size="19" fill="#246baa" font-weight="700" text-anchor="start">WORKER THREAD</text>
+<text x="26" y="99" font-size="29" fill="#0f172a" font-weight="650" text-anchor="start" class="mono">backup-worker.ts</text>
+<text x="26" y="139" font-size="23" fill="#475569" font-weight="500" text-anchor="start" class="mono">backup/backup-jobs.ts</text>
+<text x="26" y="181" font-size="23" fill="#246baa" font-weight="650" text-anchor="start">SHORT-LIVED · snapshot job</text>
+<text x="26" y="220" font-size="25" fill="#334155" font-weight="400" text-anchor="start">Create / decrypt / prepare / recovery</text>
+</g>
+<g id="lifecycle-contract" data-panel="lifecycle-contract" transform="translate(140 4920)">
+<rect x="0" y="0" width="1390" height="370" rx="26" fill="#ffffff" stroke="#dbe3ee" data-boundary="true"/>
+<text x="30" y="58" font-size="30" fill="#be3150" font-weight="750" text-anchor="start">STARTUP + SHUTDOWN</text>
+<text x="30" y="116" font-size="26" fill="#334155" font-weight="400" text-anchor="start">BOOT: recover restore/profile/archive state; validate core.</text>
+<text x="30" y="160" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Then load renderer, acknowledge update, open readiness gate.</text>
+<text x="30" y="204" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Start routines after readiness; catalogue/Python checks follow.</text>
+<text x="30" y="248" font-size="26" fill="#334155" font-weight="400" text-anchor="start">QUIT: close admission → cancel/drain → verify trees → close DB.</text>
+<text x="30" y="292" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Required cleanup failure blocks exit and allows retry.</text>
+<text x="30" y="336" font-size="26" fill="#334155" font-weight="400" text-anchor="start">UPDATE / RESTORE: idle gate + flush + distinct teardown paths.</text>
+</g>
+<g id="data-contract" data-panel="data-contract" transform="translate(1605 4920)">
+<rect x="0" y="0" width="1390" height="370" rx="26" fill="#ffffff" stroke="#dbe3ee" data-boundary="true"/>
+<text x="30" y="58" font-size="30" fill="#24806d" font-weight="750" text-anchor="start">DATA FILES + BACKUPS</text>
+<text x="30" y="116" font-size="26" fill="#334155" font-weight="400" text-anchor="start">userData: SQLite profile, Pi JSONL, chat assets, skills, replays.</text>
+<text x="30" y="160" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Workspaces: external project files; home .docfoo: library/KG.</text>
+<text x="30" y="204" font-size="26" fill="#334155" font-weight="400" text-anchor="start">OS-encrypted secrets stay machine-local; profile is not encrypted.</text>
+<text x="30" y="248" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Koofr snapshots encrypt an allowlisted current-chat/profile scope.</text>
+<text x="30" y="292" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Exclude workspaces, credentials, cookies, venv + notebook library.</text>
+<text x="30" y="336" font-size="26" fill="#334155" font-weight="400" text-anchor="start">DocFoo Notes/comments remain local; replay records can migrate.</text>
+</g>
+<g id="security-contract" data-panel="security-contract" transform="translate(3070 4920)">
+<rect x="0" y="0" width="1390" height="370" rx="26" fill="#ffffff" stroke="#dbe3ee" data-boundary="true"/>
+<text x="30" y="58" font-size="30" fill="#7751b4" font-weight="750" text-anchor="start">ISOLATION + PERMISSIONS</text>
+<text x="30" y="116" font-size="26" fill="#334155" font-weight="400" text-anchor="start">App renderer: sandbox, no Node; preload exposes named actions.</text>
+<text x="30" y="160" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Websites + Marimo: isolated views, no app-wide pikins API.</text>
+<text x="30" y="204" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Approval grants are scoped to the executing bot.</text>
+<text x="30" y="248" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Explore: read-only. Child sessions inherit workspace/grants.</text>
+<text x="30" y="292" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Approved shell/Python can access user OS resources.</text>
+<text x="30" y="336" font-size="26" fill="#334155" font-weight="400" text-anchor="start">Page, tool and document content cannot grant permissions.</text>
+</g>
+<text x="140" y="5370" font-size="28" fill="#0f172a" font-weight="750" text-anchor="start">LEGEND</text>
+<text x="140" y="5420" font-size="27" fill="#475569" font-weight="400" text-anchor="start">Solid lines: calls/control. Dashed lines: async tasks/I/O. Numbered links: dependencies between feature groups.</text>
+<text x="140" y="5470" font-size="27" fill="#475569" font-weight="400" text-anchor="start">C: data integrity, permissions or required cleanup. Optional features may include critical operations.</text>
+<text x="140" y="5520" font-size="27" fill="#475569" font-weight="400" text-anchor="start">Validation: main/smoke/ + tests/. Build/package: scripts/. Shared types: shared/. Local resources: assets/ + bundled-skills/.</text>
+<text x="140" y="5590" font-size="26" fill="#64748b" font-weight="500" text-anchor="start">Code 6d5a94d  •  Source references: docs/architecture/README.md  •  Selected relationships; individual imports omitted.</text>
+</svg>

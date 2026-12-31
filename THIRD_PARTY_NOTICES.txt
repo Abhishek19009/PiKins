@@ -1,0 +1,49 @@
+PiKins third-party notices
+
+PiKins includes third-party software. Its application MIT license does not
+replace those components' licenses. Additional notices are retained alongside
+bundled dependencies and assets, including Electron/Chromium notices and the
+licenses accompanying native/WASM components and fonts.
+
+Patrick Hand Regular (unmodified local TrueType font)
+Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at).
+Licensed under SIL Open Font License 1.1.
+Source: https://github.com/google/fonts/tree/main/ofl/patrickhand
+Full license and attribution: dist/renderer/assets/fonts/patrick-hand/OFL.txt
+and NOTICE.md. Theme names do not imply endorsement or affiliation.
+
+Workspace search: @vscode/ripgrep 1.18.0 (Microsoft, MIT), with pinned
+platform binaries shipped inside npm packages, not downloaded at runtime.
+Source: https://github.com/microsoft/vscode-ripgrep
+Ripgrep source/license: https://github.com/BurntSushi/ripgrep (MIT or Unlicense).
+The platform package's LICENSE is retained alongside the bundled binary.
+
+Pi SDK and related @earendil-works packages
+Source: https://github.com/earendil-works/pi/tree/v1.1.0
+Upstream license: https://github.com/earendil-works/pi/blob/v1.1.0/LICENSE
+
+MIT License
+
+Copyright (c) 2025 Mario Zechner
+
+The following MIT license also applies to the bundled search components:
+- ripgrep: Copyright (c) 2015 Andrew Gallant
+- vscode-ripgrep: Copyright (c) Microsoft Corporation, all rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

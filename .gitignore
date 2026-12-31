@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+*.log
+*.tmp
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+pikins.json
+pikins.pre-sqlite*.json
+.pi/
+.deployment-cache/

@@ -1,0 +1,60 @@
+@font-face{font-family:PatrickHand;src:url('./assets/fonts/patrick-hand/PatrickHand-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+
+:root[data-theme^=excalidraw-]{
+  --sketch-line:color-mix(in srgb,var(--muted) 60%,var(--border-strong));
+  --sketch-blue:color-mix(in srgb,var(--link) 7%,var(--card));
+  --sketch-green:color-mix(in srgb,var(--good) 7%,var(--panel));
+  --sketch-edge:20px;
+  --sketch-texture:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath d='M0 0h180v180H0z' filter='url(%23p)' opacity='.035'/%3E%3C/svg%3E");
+}
+:root[data-theme=excalidraw-light]{--sketch-outline:url('./assets/sketch/outline-light.svg');--sketch-user-fill:#d7cabb;--sketch-whisker-ink:#b4824f}
+:root[data-theme=excalidraw-dark]{--sketch-outline:url('./assets/sketch/outline-dark.svg');--sketch-user-fill:#443428;--sketch-whisker-ink:#c7a171}
+:root[data-theme^=excalidraw-] body{font-family:PatrickHand,Inter,'Segoe UI',sans-serif;letter-spacing:.01em;font-variant-ligatures:none}
+:root[data-theme^=excalidraw-] :is(.settings-dialog,.plugins-dialog,.skill-editor,.bot-dialog){--dialog-font-size:18px;--dialog-detail-size:16px;--dialog-heading-size:20px;--dialog-title-size:24px}
+@media(max-width:600px){:root[data-theme^=excalidraw-] :is(.settings-dialog,.plugins-dialog,.skill-editor,.bot-dialog){--dialog-font-size:17px;--dialog-title-size:22px}}
+:root[data-theme^=excalidraw-] :is(.center,.sidebar,.detail,.dialog,.birth-card){background-image:var(--sketch-texture)}
+:root[data-theme^=excalidraw-] .app{border:1.5px solid var(--sketch-line);border-radius:18px}
+:root[data-theme^=excalidraw-] :is(.sidebar,.detail,.chat-head,.workspace-strip,.detail-header,.sidebar-footer,.dialog-header,.dialog-actions){border-color:var(--sketch-line)}
+:root[data-theme^=excalidraw-] :is(.sidebar-search,.font-control,.composer,.bubble,.qna-card,.approval-card,.collaboration-thread,.subagent-setup-card,.dialog,.browser-activity-card,.side-screen-frame,.image-tile,.kg-stage,.toast,.settings-pane>section,.providers-pane>section,.shortcuts-pane>section,.composio-pane>section,.plugin-card,.chat-file-card,.routine-card,.handoff-card){
+  border:1.35px solid var(--sketch-line);
+  border-radius:17px 19px 16px 18px / 19px 16px 18px 17px;
+}
+:root[data-theme^=excalidraw-] :where(.app,.sidebar-search,.font-control,.composer,.bubble,.qna-card,.approval-card,.collaboration-thread,.subagent-setup-card,.dialog,.browser-activity-card,.side-screen-frame,.image-tile,.kg-stage,.toast,.settings-pane>section,.providers-pane>section,.shortcuts-pane>section,.composio-pane>section,.plugin-card,.chat-file-card,.routine-card,.handoff-card,.subagent-summary,.bot-row.selected:not(.pinned-bot),.primary,.secondary,.danger,.input,.field input:not([type=checkbox]):not([type=radio]):not([type=range]),.field textarea,.response-options select,.qna-option,.markdown pre,.chat-file-preview){
+  border-image-source:var(--sketch-outline);
+  border-image-slice:20;
+  border-image-width:var(--sketch-edge);
+  border-image-repeat:stretch;
+}
+:root[data-theme^=excalidraw-] .dialog{box-shadow:0 16px 55px var(--shadow)}
+:root[data-theme^=excalidraw-] .composer{--sketch-edge:calc(var(--composer-button-size)*.5 + 5px);border-radius:28px 32px 29px 31px / 30px 28px 33px 29px;background-color:var(--composer-fill)}
+:root[data-theme^=excalidraw-] .message.assistant .bubble{background:var(--sketch-blue);line-height:1.6}
+:root[data-theme^=excalidraw-] .message.user .bubble{--sketch-ink:var(--attention);background:var(--sketch-user-fill);line-height:1.6}
+:root[data-theme^=excalidraw-] :is(.collaboration-thread,.subagent-summary,.qna-heading){background-color:var(--sketch-green)}
+:root[data-theme^=excalidraw-] .collaboration-thread{overflow:hidden}
+:root[data-theme^=excalidraw-] .subagent-summary{--sketch-edge:14px;padding:8px 12px;border-width:1px;border-style:solid;border-color:var(--sketch-line);border-radius:13px}
+:root[data-theme^=excalidraw-] .bot-row.selected:not(.pinned-bot){--sketch-edge:14px;background:color-mix(in srgb,var(--link) 11%,var(--raised));border-width:1px;border-style:solid;border-color:var(--sketch-line);box-shadow:none;border-radius:13px}
+:root[data-theme^=excalidraw-] :is(.primary,.secondary,.danger,.input,.field input,.field textarea,.response-options select,.qna-option){--sketch-edge:12px;border-radius:9px;border-color:var(--sketch-line)}
+:root[data-theme^=excalidraw-] :is(.font-control,.sidebar-search){--sketch-edge:12px}
+:root[data-theme^=excalidraw-] :is(.primary,.secondary,.danger){font-size:14px;border-width:1.25px}
+:root[data-theme^=excalidraw-] :is(.input,.field input,.field textarea,.response-options select):focus-visible{outline:2px solid var(--link);outline-offset:3px}
+:root[data-theme^=excalidraw-] :is(.send,.stop){border:1.35px solid var(--sketch-line);border-radius:48% 52% 49% 51%;background:color-mix(in srgb,var(--good) 12%,var(--control-fill))}
+:root[data-theme^=excalidraw-] .bot-name{font-size:17px;letter-spacing:.01em}
+:root[data-theme^=excalidraw-] .bot-preview{font-size:14px}
+:root[data-theme^=excalidraw-] :is(.identity,.dialog-header h2){letter-spacing:.01em}
+:root[data-theme^=excalidraw-] :is(.bot-time,.day-stamp,.qna-status,.form-hint,.hint,.qna-hint){font-size:12px}
+:root[data-theme^=excalidraw-] :is(.working-label,.qna-tab,.settings-tab){font-size:13px}
+:root[data-theme^=excalidraw-] .qna-option-description{font-size:max(13px,.85em)}
+:root[data-theme^=excalidraw-] .sidebar-search input{font-size:16px}
+:root[data-theme^=excalidraw-] :is(.markdown code,.markdown pre,.technical-details pre,.skill-raw,.docfoo-source-content pre,.chat-file-preview){font-family:'Cascadia Code',Consolas,monospace;letter-spacing:normal;font-variant-ligatures:normal}
+@supports(-webkit-mask-box-image-source:url('./assets/sketch/outline-light.svg')){
+  :root[data-theme^=excalidraw-] :is(.app,.sidebar-search,.font-control,.composer,.bubble,.qna-card,.approval-card,.collaboration-thread,.subagent-setup-card,.dialog,.browser-activity-card,.side-screen-frame,.image-tile,.kg-stage,.settings-pane>section,.providers-pane>section,.shortcuts-pane>section,.composio-pane>section,.plugin-card,.chat-file-card,.routine-card,.handoff-card,.subagent-summary,.markdown pre,.chat-file-preview){position:relative}
+  :root[data-theme^=excalidraw-] :is(.app,.sidebar-search,.font-control,.composer,.bubble,.qna-card,.approval-card,.collaboration-thread,.subagent-setup-card,.dialog,.browser-activity-card,.side-screen-frame,.image-tile,.kg-stage,.toast,.settings-pane>section,.providers-pane>section,.shortcuts-pane>section,.composio-pane>section,.plugin-card,.chat-file-card,.routine-card,.handoff-card,.subagent-summary,.markdown pre,.chat-file-preview){border-image-source:none;border-color:transparent}
+  :root[data-theme^=excalidraw-] :is(.app,.sidebar-search,.font-control,.composer,.bubble,.qna-card,.approval-card,.collaboration-thread,.subagent-setup-card,.dialog,.browser-activity-card,.side-screen-frame,.image-tile,.kg-stage,.toast,.settings-pane>section,.providers-pane>section,.shortcuts-pane>section,.composio-pane>section,.plugin-card,.chat-file-card,.routine-card,.handoff-card,.subagent-summary,.markdown pre,.chat-file-preview)::after{
+    content:'';position:absolute;inset:0;z-index:3;pointer-events:none;background:var(--sketch-ink,var(--muted));
+    -webkit-mask-box-image-source:var(--sketch-outline);-webkit-mask-box-image-slice:20;-webkit-mask-box-image-width:var(--sketch-edge);-webkit-mask-box-image-repeat:stretch;
+  }
+  :root[data-theme^=excalidraw-] :is(.composer,.sidebar-search):focus-within{--sketch-ink:var(--link)}
+}
+:root[data-theme^=excalidraw-] .transcript{padding-left:max(32px,calc((100% - var(--chat-content-width))/2))}
+:root[data-theme^=excalidraw-] .transcript .message.assistant>.bubble{position:relative}
+:root[data-theme^=excalidraw-] .transcript .message.assistant>.bubble::before{content:'';position:absolute;z-index:1;pointer-events:none;user-select:none;left:-26px;top:8px;width:20px;height:26px;background:var(--sketch-whisker-ink);mask-image:url('./assets/sketch/whiskers.svg');mask-size:contain;mask-position:center;mask-repeat:no-repeat}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="32" viewBox="0 0 24 32">
+  <!-- Three small, hand-drawn rays; CSS supplies the theme's muted orange ink. -->
+  <path d="M14 4 Q17 7 19 11 M5 16 Q11 18 18 20 M8 28 Q12 27 17 27"
+        fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

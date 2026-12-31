@@ -1,0 +1,5 @@
+# Marimo skill attribution
+
+These skills and supporting references are adapted from the Apache-2.0 licensed official `marimo-team/skills` and `marimo-team/marimo-pair` repositories. Copyright remains with their contributors. Original licenses are included. `SOURCES.json` records the exact reviewed upstream commits and files; no runtime skill downloads or terminal-agent installation occur.
+
+PiKins changes: primary notebook/pair workflow instructions and transport/config/export/deployment references were adapted to app-owned tools and one shared Python venv; Bash/uv/sandbox startup instructions were removed. Widget instructions received app integration guidance and a button typo correction. Example Python requirements/version were adjusted to the pinned runtime. Notebook guidance additionally distinguishes formatting warnings from failures, avoids redundant post-write lint, documents UI-value ownership/dropdown/HTML contracts, and records pinned code-mode help inaccuracies and per-request output snapshots. Other notebook concepts, API examples and reference guidance are retained. These adapted instructions are not an endorsement by the Marimo team.

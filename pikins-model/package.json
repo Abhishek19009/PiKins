@@ -1,0 +1,16 @@
+{
+  "name": "pikins-model-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "secret:from-env": "node provision-key.mjs",
+    "models:ui": "node operator/server.mjs",
+    "ui-smoke": "node tests/run-ui-smoke.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.151.1"
+  }
+}
